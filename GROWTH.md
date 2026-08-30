@@ -6,7 +6,7 @@ Living document. Edit as reality changes. Updated 2026-05-26.
 
 ## Where you are right now
 
-- Product is live at https://knowurpolicy.com
+- Product is live at https://knowurpolicy.info
 - ~5 activated users, mostly your own test traffic
 - ~₹0 real revenue (all live charges so far were tests)
 - Solo founder, no marketing budget allocated
@@ -93,7 +93,7 @@ Highest-leverage move when activated < 50. You're trading time for users
 > Hey — saw your post about [specific thing they said]. I built a tool that
 > reads rental agreements and pulls out the unfair clauses + deposit traps
 > in plain English. Takes 30 seconds. Want me to run yours? Free, no
-> account needed for the first one. knowurpolicy.com
+> account needed for the first one. knowurpolicy.info
 
 Personalise the first sentence every time. Hit send 5x per day, 5 days a
 week = 100 personal DMs / month. Expect 20% response, 5% activation = ~5
@@ -124,7 +124,7 @@ Pick 1 article / week. Each targets a specific long-tail query:
 - "PG agreement vs rental agreement: what's the difference?"
 
 Each article is ~1500 words, ends with "Run your own analysis →
-knowurpolicy.com/lease". Internal-link the articles to each other. Set
+knowurpolicy.info/lease". Internal-link the articles to each other. Set
 canonical URL. Use the existing JSON-LD setup as a template.
 
 These take 3–6 months to rank but compound forever. By month 6 you should

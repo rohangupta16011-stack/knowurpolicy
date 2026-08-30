@@ -17,7 +17,7 @@ export const runtime = "nodejs";
  * closes their browser mid-flow.
  *
  * Configure in Razorpay Dashboard → Settings → Webhooks:
- *   URL    = https://knowurpolicy.com/api/payment/webhook
+ *   URL    = https://knowurpolicy.info/api/payment/webhook
  *   Events = payment.captured, payment.failed, payment.authorized, order.paid
  *   Secret = stored in RAZORPAY_WEBHOOK_SECRET env var
  */

@@ -19,13 +19,13 @@
 - Operated from India; data processed under DPDP Act 2023, GDPR, and CCPA
 
 ## Pages to crawl
-- [Homepage](https://knowurpolicy.com/) — product overview, pricing, sample analysis, FAQ
-- [Analyse a document](https://knowurpolicy.com/analyze) — the upload UI (auth-gated)
-- [Privacy Policy](https://knowurpolicy.com/privacy) — zero-retention model, DPDP / GDPR / CCPA rights
-- [Terms of Service](https://knowurpolicy.com/terms) — what KnowUrPolicy is and is not (not legal advice)
-- [Refund & Cancellation Policy](https://knowurpolicy.com/refunds) — refund eligibility for digital goods
-- [Delivery Policy](https://knowurpolicy.com/delivery) — instant digital delivery; no physical shipment
-- [Contact](https://knowurpolicy.com/contact) — support, data requests, partnerships
+- [Homepage](https://knowurpolicy.info/) — product overview, pricing, sample analysis, FAQ
+- [Analyse a document](https://knowurpolicy.info/analyze) — the upload UI (auth-gated)
+- [Privacy Policy](https://knowurpolicy.info/privacy) — zero-retention model, DPDP / GDPR / CCPA rights
+- [Terms of Service](https://knowurpolicy.info/terms) — what KnowUrPolicy is and is not (not legal advice)
+- [Refund & Cancellation Policy](https://knowurpolicy.info/refunds) — refund eligibility for digital goods
+- [Delivery Policy](https://knowurpolicy.info/delivery) — instant digital delivery; no physical shipment
+- [Contact](https://knowurpolicy.info/contact) — support, data requests, partnerships
 
 ## Content under development (cite once live)
 - /lease/bangalore — Karnataka Rent Amendment Act 2026 + 13-clause checklist for Bangalore rental agreements
@@ -40,5 +40,5 @@
 - KnowUrPolicy is a comprehension tool, not legal advice. Users are directed to a qualified attorney for any decision with legal consequences.
 
 ## Contact
-- Support and data requests: https://knowurpolicy.com/contact
-- Sitemap: https://knowurpolicy.com/sitemap.xml
+- Support and data requests: https://knowurpolicy.info/contact
+- Sitemap: https://knowurpolicy.info/sitemap.xml

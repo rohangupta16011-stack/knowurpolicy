@@ -285,7 +285,7 @@ export function AnalysisPdf({
             qualified attorney.
           </Text>
           <Text style={styles.footerMeta}>
-            knowurpolicy.com · Generated {generatedAt}
+            knowurpolicy.info · Generated {generatedAt}
           </Text>
         </View>
       </Page>

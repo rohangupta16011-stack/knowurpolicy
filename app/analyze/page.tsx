@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { Suspense, useEffect, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import {
@@ -73,6 +73,28 @@ const PROCESSING_STAGES = [
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
 export default function AnalyzePage() {
+  // useSearchParams() requires a Suspense boundary at build time (Next.js
+  // bails the whole route to client-only rendering, or fails the build,
+  // otherwise) — isolated here so the rest of the page can stay as-is.
+  return (
+    <Suspense fallback={<PageLoadingFallback />}>
+      <AnalyzePageInner />
+    </Suspense>
+  );
+}
+
+function PageLoadingFallback() {
+  return (
+    <>
+      <Nav />
+      <main className="mx-auto flex max-w-3xl items-center justify-center px-6 py-24">
+        <Loader className="h-5 w-5 animate-spin text-amber" />
+      </main>
+    </>
+  );
+}
+
+function AnalyzePageInner() {
   const [stage, setStage] = useState<Stage>({ kind: "idle" });
   // Email survives across re-analyses (user enters once, keeps going).
   // When signed in via Google, this is auto-populated from the profile and

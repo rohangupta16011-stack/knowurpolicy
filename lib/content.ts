@@ -25,7 +25,7 @@ export const FAQS = [
   },
   {
     q: "What happens after my free analysis?",
-    a: "Your first analysis is free, no card required. After that, additional analyses are paid per document at your regional price. There's no subscription — you only pay when you upload another document.",
+    a: "Your first analysis is free, no card required. After that, additional analyses are paid per document. There's no subscription — you only pay when you upload another document.",
   },
   {
     q: "What do I see on screen vs. in the PDF?",
@@ -33,19 +33,15 @@ export const FAQS = [
   },
   {
     q: "How does Q&A pricing work?",
-    a: "After your free analysis you get one follow-up question on the document at no charge. Need more? A bundle of 5 additional questions is available as a small one-time add-on at the same regional price.",
-  },
-  {
-    q: "Why does the price differ by region?",
-    a: "We charge in your local currency at a tier suited to your market — Indian users pay in ₹, customers in the US/UK/EU/AU pay in USD, and emerging markets get a discounted USD rate. This keeps the product accessible regardless of where you live.",
+    a: "After your free analysis you get one follow-up question on the document at no charge. Need more? A bundle of 5 additional questions is available as a small one-time add-on.",
   },
 ];
 
 export const META_TITLE =
-  "KnowUrPolicy — AI Rental Agreement & Contract Analyser for India (Free First Doc)";
+  "KnowUrPolicy — AI Document Analyser for Any Contract or Policy (Free First Doc)";
 
 export const META_DESCRIPTION =
-  "Upload your rental agreement, employment contract, insurance policy, or any legal PDF and get a plain-English clause-by-clause breakdown in 30 seconds. Free first doc; ₹99 each after. India-first.";
+  "Upload any policy, contract, lease, NDA, or legal PDF and get a plain-English clause-by-clause breakdown with risk flags in 30 seconds. Free first doc; ₹99 each after.";
 
 export const META_KEYWORDS = [
   "AI contract analyser",

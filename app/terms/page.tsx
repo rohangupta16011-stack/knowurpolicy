@@ -117,7 +117,7 @@ export default function TermsPage() {
 
       <H2>6. Pricing and payments</H2>
       <P>
-        KnowUrPolicy uses a pay-per-document model with region-aware pricing
+        KnowUrPolicy uses a pay-per-document model, priced
         in your local currency. Current pricing:
       </P>
       <Ul>

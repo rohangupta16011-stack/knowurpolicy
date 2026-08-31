@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import { useSearchParams } from "next/navigation";
 import {
   Check,
   ChevronDown,
@@ -18,6 +19,7 @@ import {
   ShieldCheck,
   TriangleAlert,
 } from "lucide-react";
+import FeedbackModal from "@/components/FeedbackModal";
 import LegalDisclaimer from "@/components/LegalDisclaimer";
 import Nav from "@/components/Nav";
 import PaymentButton from "@/components/PaymentButton";
@@ -76,6 +78,12 @@ export default function AnalyzePage() {
   // When signed in via Google, this is auto-populated from the profile and
   // the manual email input is hidden in UploadView.
   const [email, setEmail] = useState("");
+
+  // Surfaces failures the OAuth callback route bounces back as ?auth_error=
+  // (e.g. the user denied Google consent, or the Supabase code exchange
+  // failed) — previously silently dropped, leaving a blank sign-in screen.
+  const searchParams = useSearchParams();
+  const authError = searchParams.get("auth_error");
 
   const supabaseConfigured = isSupabaseBrowserConfigured();
   const [auth, setAuth] = useState<AuthState>(
@@ -260,6 +268,18 @@ export default function AnalyzePage() {
               us.
             </p>
           </header>
+          {authError && (
+            <div
+              role="alert"
+              className="mt-5 flex items-start gap-2.5 rounded-md border border-flag-r-text/30 bg-flag-r-bg px-3.5 py-3 text-sm text-flag-r-text"
+            >
+              <TriangleAlert className="mt-0.5 h-4 w-4 flex-none" />
+              <span>
+                Sign-in didn&apos;t go through ({humanizeAuthError(authError)}).
+                Please try again.
+              </span>
+            </div>
+          )}
           <div className="mt-7">
             <SignInPrompt redirectNext="/analyze" />
           </div>
@@ -335,6 +355,21 @@ export default function AnalyzePage() {
       <LegalDisclaimer />
     </>
   );
+}
+
+/** Maps the ?auth_error= codes set by app/auth/callback/route.ts (plus raw
+ *  Supabase error_description strings) to user-facing copy. */
+function humanizeAuthError(code: string): string {
+  switch (code) {
+    case "missing_code":
+      return "Google didn't return a valid response";
+    case "callback_failed":
+      return "an unexpected server error";
+    case "access_denied":
+      return "you cancelled the Google sign-in";
+    default:
+      return code.replace(/[_+]/g, " ");
+  }
 }
 
 function StepIndicator({ current }: { current: 1 | 2 | 3 }) {
@@ -668,7 +703,7 @@ function PaymentRequiredView({
         </div>
 
         <p className="mt-4 text-center text-xs text-navy-mid">
-          Region-aware price · Razorpay handles the payment
+          Razorpay handles the payment
         </p>
       </div>
 
@@ -989,6 +1024,7 @@ function DownloadCard({
     | { kind: "error"; message: string };
 
   const [state, setState] = useState<DownloadState>({ kind: "ready" });
+  const [feedbackOpen, setFeedbackOpen] = useState(false);
 
   async function fetchAndSavePdf(token: string) {
     setState({ kind: "downloading" });
@@ -1018,6 +1054,7 @@ function DownloadCard({
       a.remove();
       URL.revokeObjectURL(url);
       setState({ kind: "done" });
+      setFeedbackOpen(true);
     } catch (e) {
       setState({
         kind: "error",
@@ -1122,6 +1159,13 @@ function DownloadCard({
           />
         )}
       </div>
+
+      <FeedbackModal
+        open={feedbackOpen}
+        onClose={() => setFeedbackOpen(false)}
+        source="post_download"
+        email={email || undefined}
+      />
     </div>
   );
 }

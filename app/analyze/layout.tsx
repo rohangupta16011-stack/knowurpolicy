@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   // String here is composed via the root layout's title template
   // (`%s — KnowUrPolicy`), so just provide the page-specific portion.
-  title: "Upload a Rental Agreement, Contract or Policy",
+  title: "Upload a Contract, Policy or Legal Document",
   description:
     "Sign in with Google, upload your PDF, and get a plain-English clause-by-clause breakdown in 30 seconds. First analysis free; ₹99 each after.",
   alternates: { canonical: "/analyze" },

@@ -64,6 +64,10 @@ export async function POST(req: NextRequest) {
   // Drop ".pdf" if filename already has it, then re-attach our own.
   const baseName = filename.replace(/\.pdf$/i, "");
   const downloadName = `${baseName} — KnowUrPolicy.pdf`;
+  // RFC 6266: the plain `filename=` param is NOT percent-decoded by
+  // browsers, so it needs an ASCII-safe fallback (the em dash → hyphen).
+  // Full-fidelity UTF-8 goes in `filename*=` instead, which IS decoded.
+  const asciiFallback = downloadName.replace(/—/g, "-").replace(/[^\x20-\x7E]/g, "");
 
   // Coerce Buffer → ArrayBuffer slice for Response body typing
   const ab = new ArrayBuffer(buffer.byteLength);
@@ -73,7 +77,7 @@ export async function POST(req: NextRequest) {
     status: 200,
     headers: {
       "content-type": "application/pdf",
-      "content-disposition": `attachment; filename="${encodeURIComponent(downloadName)}"`,
+      "content-disposition": `attachment; filename="${asciiFallback}"; filename*=UTF-8''${encodeURIComponent(downloadName)}`,
       "cache-control": "no-store",
     },
   });

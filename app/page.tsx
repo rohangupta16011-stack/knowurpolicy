@@ -470,7 +470,7 @@ function Pricing({ pricing }: { pricing: PricingTier }) {
             </span>
           </div>
           <p className="mt-1 text-xs text-navy-mid">
-            Charged in {pricing.currency} · region-aware
+            Charged in {pricing.currency}
           </p>
           <ul className="mt-5 space-y-2 text-sm text-navy">
             <FeatureItem>Full analysis in ~30 seconds</FeatureItem>

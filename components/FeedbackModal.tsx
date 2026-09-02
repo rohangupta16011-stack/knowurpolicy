@@ -63,12 +63,12 @@ export default function FeedbackModal({
       role="dialog"
       aria-modal="true"
       aria-labelledby="feedback-title"
-      className="fixed inset-0 z-[100] flex items-center justify-center bg-navy/40 px-4 backdrop-blur-sm"
+      className="fixed inset-0 z-[100] flex items-start justify-center overflow-y-auto bg-navy/40 px-4 py-10 backdrop-blur-sm"
       onClick={(e) => {
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="w-full max-w-sm rounded-lg border border-ink-12 bg-white p-6 shadow-xl">
+      <div className="my-auto w-full max-w-sm rounded-lg border border-ink-12 bg-white p-6 shadow-xl">
         <div className="flex items-start justify-between">
           <h2 id="feedback-title" className="font-display text-lg font-bold text-navy">
             How did we do?

@@ -25,11 +25,13 @@ export default function LandingPage() {
     <>
       <StructuredData pricing={pricing} />
       <Nav />
-      <Hero />
-      <Features />
-      <SamplePreview />
-      <Pricing pricing={pricing} />
-      <FAQ />
+      <main>
+        <Hero />
+        <Features />
+        <SamplePreview />
+        <Pricing pricing={pricing} />
+        <FAQ />
+      </main>
       <Footer />
       <LegalDisclaimer />
     </>

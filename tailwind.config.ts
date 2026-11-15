@@ -20,9 +20,12 @@ const config: Config = {
           mid: "#15406B",
           light: "#1E5490",
         },
+        // Darkened from #C96A00 / #E07B00 so white-on-amber buttons and
+        // amber-on-cream text pass WCAG AA (4.5:1). Hover goes darker, not
+        // lighter — the old lighter hover was 3.0:1 against white.
         amber: {
-          DEFAULT: "#C96A00",
-          hover: "#E07B00",
+          DEFAULT: "#A85800",
+          hover: "#8F4A00",
           soft: "#FEF3E2",
         },
         cream: "#FAF8F5",

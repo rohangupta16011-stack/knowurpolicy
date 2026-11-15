@@ -48,9 +48,10 @@ export default function Nav({ showTryFree = true }: { showTryFree?: boolean }) {
             <button
               type="button"
               onClick={() => setFeedbackOpen(true)}
+              aria-label="Feedback"
               className="flex items-center gap-1.5 rounded-full border border-ink-12 bg-white px-2.5 py-1.5 text-xs font-semibold text-navy transition hover:bg-cream sm:px-3.5"
             >
-              <MessageSquareText className="h-3.5 w-3.5 text-amber" />
+              <MessageSquareText aria-hidden="true" className="h-3.5 w-3.5 text-amber" />
               <span className="hidden sm:inline">Feedback</span>
             </button>
             {showTryFree && (

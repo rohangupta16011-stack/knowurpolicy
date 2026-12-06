@@ -202,6 +202,272 @@ export const POLICIES: Policy[] = [
       url: "https://healthstatic.policybazaar.com/health-insurance/Insurer_Document/HDFC/optima-secure-revision-pw%20(1).pdf",
     },
   },
+  {
+    slug: "star-health-comprehensive",
+    insurer: "Star Health",
+    name: "Star Comprehensive",
+    uin: "SHAHLIP26044V092526",
+    title: "Star Health Comprehensive: waiting periods, room rent and the clauses to check",
+    metaTitle: "Star Comprehensive Waiting Period, Room Rent & Co-payment Explained",
+    description:
+      "What the Star Comprehensive Insurance Policy wording (V.24) says about the pre-existing disease waiting period, the PED buy-back, room rent, the age-61 co-payment and claim deadlines, with clause numbers.",
+    targetQuery: "star comprehensive policy waiting period",
+    updated: "2026-12-06",
+    shortAnswer:
+      "Under the V.24 wording, pre-existing diseases are covered after 36 months, or 12 months if you bought the PED buy-back at your first purchase. Listed conditions are covered after 24 months and new illnesses after 30 days. Room cover is a single private A/C room, and anyone who joins at 61 or older pays 10% of every claim. Reimbursement claims must be filed within 15 days of discharge, which is shorter than most policies.",
+    facts: [
+      {
+        label: "Initial waiting period",
+        value: "30 days for illness. Accidents are covered from day 1. Waived if you have had continuous cover for more than 12 months.",
+        ref: "Excl03",
+      },
+      {
+        label: "Pre-existing diseases",
+        value: "36 months of continuous coverage. With the optional PED buy-back, 12 months.",
+        ref: "Excl01, Optional Cover 25",
+      },
+      {
+        label: "Specified diseases and procedures",
+        value: "24 months of continuous coverage, except for accidents.",
+        ref: "Excl02",
+      },
+      {
+        label: "Room",
+        value: "Single private A/C room: the most economical single room in that hospital, not a deluxe room or suite.",
+        ref: "II.1, Definitions",
+      },
+      {
+        label: "Higher room than eligible",
+        value: "Expenses that vary with the room are paid in proportion. That covers nursing, OT and doctors' fees, but not medicines, consumables, implants, diagnostics or ICU charges.",
+        ref: "II.1 note, Definitions",
+      },
+      {
+        label: "Co-payment",
+        value: "10% of every claim for anyone aged 61 or older at entry. It doesn't apply to people who joined before 61 and renew without a break.",
+        ref: "Conditions, I. Co-payment",
+      },
+      {
+        label: "Claim notification",
+        value: "Within 24 hours of an emergency admission. At least 48 hours before a planned one.",
+        ref: "Claims procedure, D",
+      },
+      {
+        label: "Reimbursement documents",
+        value: "Within 15 days of discharge. Post-hospitalisation bills within 15 days after the 90-day post-hospitalisation period ends.",
+        ref: "Claims procedure, C",
+      },
+      {
+        label: "Restoration and bonus",
+        value: "Sum insured restored 100% once a year after it runs out. Cumulative bonus of 50% a claim-free year (₹5 lakh cover) or 100% (₹7.5 lakh and above), up to 100%.",
+        ref: "II.12, II.13",
+      },
+      {
+        label: "Moratorium",
+        value: "After 60 continuous months of cover, the policy can't be contested for non-disclosure except for established fraud.",
+        ref: "Moratorium Period",
+      },
+    ],
+    watchOuts: [
+      "The 15-day window to file a reimbursement claim is half of what most insurers give. Start collecting documents at discharge.",
+      "The PED buy-back can only be bought at your first purchase of Star Comprehensive. It isn't available at renewal or on a policy ported from another insurer, and it needs a medical screening.",
+      "The 10% co-payment depends on your age when you join, not your age today. Joining at 60 and renewing without a break avoids it.",
+      "Notifying the insurer on time is a condition of the claim, though the wording says Star will consider relaxing the time limit when there's a genuine reason for the delay.",
+      "Increasing the sum insured restarts the PED and 24-month waits for the extra amount.",
+    ],
+    faqs: [
+      {
+        q: "What is the pre-existing disease waiting period in Star Comprehensive?",
+        a: "36 months of continuous coverage under the V.24 wording, or 12 months if the optional PED buy-back was bought at the first purchase.",
+      },
+      {
+        q: "Does Star Comprehensive have a room rent limit?",
+        a: "It covers a single private A/C room. If you take a costlier room, expenses that vary with the room are paid in proportion; medicines, implants, diagnostics and ICU charges are not cut.",
+      },
+      {
+        q: "Is there a co-payment in Star Comprehensive?",
+        a: "Yes, 10% of every claim for people who join at 61 or older. It doesn't apply if you joined before 61 and kept renewing without a break.",
+      },
+      {
+        q: "How long do I have to file a reimbursement claim with Star Health?",
+        a: "15 days from the date of discharge for hospitalisation and pre-hospitalisation bills.",
+      },
+    ],
+    wording: {
+      label: "Star Comprehensive Insurance Policy wording V.24 (UIN SHAHLIP26044V092526), from Star Health's product page",
+      url: "https://www.starhealth.in/v2/health-insurance/comprehensive-health-insurance/",
+    },
+  },
+  {
+    slug: "care-supreme",
+    insurer: "Care Health",
+    name: "Care Supreme",
+    uin: "CHIHLIP27061V032627",
+    title: "Care Supreme: waiting periods, room rent and the hidden co-payments",
+    metaTitle: "Care Supreme Waiting Period, Room Rent & Co-payment Explained",
+    description:
+      "What Care Health's Care Supreme policy wording says about the PED waiting period, room rent, the discount options that add a 10% or 20% co-payment, and claim deadlines, with clause numbers.",
+    targetQuery: "care supreme waiting period",
+    updated: "2026-12-06",
+    shortAnswer:
+      "Under the Care Supreme wording, pre-existing diseases are covered after 36 months and 24 named ailments after 24 months. Room and ICU have no limit by default. The catch is in the optional discounts: Smart Select adds a 20% co-payment outside Care's listed hospitals, and True Connect adds 10% if you're admitted without first consulting Care's doctor network. Both are on your schedule if you took them.",
+    facts: [
+      {
+        label: "Initial waiting period",
+        value: "30 days for illness. Accidents are covered from day 1.",
+        ref: "4.1 (a)(iii), Excl03",
+      },
+      {
+        label: "Pre-existing diseases",
+        value: "36 months of continuous coverage, unless PED Wait Period Modification was bought, in which case the schedule shows the shorter period.",
+        ref: "4.1 (a)(i), 3.2.3",
+      },
+      {
+        label: "Named ailments",
+        value: "24 months of continuous coverage, except for accidents.",
+        ref: "4.1 (a)(ii), Excl02",
+      },
+      {
+        label: "Room rent",
+        value: "No limit on room or ICU charges by default. If you opted for Room Rent Modification, you're limited to a single private AC room or a twin-sharing room, as your schedule shows.",
+        ref: "3.1.1 (ix), 3.2.2",
+      },
+      {
+        label: "Smart Select (optional discount)",
+        value: "20% co-payment on every claim at hospitals outside Care's Annexure III list, on top of any other co-payment.",
+        ref: "3.2.1",
+      },
+      {
+        label: "True Connect (optional discount)",
+        value: "10% co-payment on every non-emergency claim where you didn't first consult Care's empanelled doctors.",
+        ref: "3.2.19",
+      },
+      {
+        label: "Claim notification",
+        value: "Within 48 hours of an emergency admission or before discharge. At least 48 hours before a planned admission.",
+        ref: "Claims procedure (iv), (v)",
+      },
+      {
+        label: "Reimbursement documents",
+        value: "Within 30 days of discharge.",
+        ref: "Claims procedure (ii)",
+      },
+      {
+        label: "Moratorium",
+        value: "After five continuous years of cover, the policy can't be contested for non-disclosure except for established fraud.",
+        ref: "5.12",
+      },
+    ],
+    watchOuts: [
+      "Smart Select and True Connect lower your premium by adding co-payments. If either is on your schedule, check Care's hospital list before a planned admission.",
+      "With True Connect, an emergency admission is exempt, but a planned surgery without a prior consultation through Care's doctor network costs you 10% of the claim.",
+      "The Smart Select co-payment stacks: 20% applies in addition to any other co-payment on your policy.",
+      "Room Rent Modification turns the default 'no limit' into a room category. Staying in a costlier room then cuts associated expenses in proportion.",
+      "Increasing the sum insured restarts the PED and 24-month waits for the extra amount.",
+    ],
+    faqs: [
+      {
+        q: "What is the pre-existing disease waiting period in Care Supreme?",
+        a: "36 months of continuous coverage, unless the PED Wait Period Modification option was bought, in which case the shorter period on your schedule applies.",
+      },
+      {
+        q: "Does Care Supreme have a room rent limit?",
+        a: "Not by default: room and ICU charges have no limit. Only the optional Room Rent Modification limits you to a single private AC or twin-sharing room.",
+      },
+      {
+        q: "Does Care Supreme have a co-payment?",
+        a: "Not in the base cover. The optional Smart Select discount adds 20% outside listed hospitals, and the optional True Connect discount adds 10% when you skip the doctor-network consultation for a non-emergency admission.",
+      },
+      {
+        q: "How soon must I inform Care Health about a hospitalisation?",
+        a: "Within 48 hours of an emergency admission or before discharge, and at least 48 hours before a planned admission.",
+      },
+    ],
+    wording: {
+      label: "Care Supreme policy terms and conditions (UIN CHIHLIP27061V032627), from Care Health's product page",
+      url: "https://www.careinsurance.com/product/care-supreme",
+    },
+  },
+  {
+    slug: "tata-aig-medicare-premier",
+    insurer: "Tata AIG",
+    name: "MediCare Premier",
+    uin: "TATHLIP26052V052526",
+    title: "Tata AIG MediCare Premier: waiting periods, restore and the clauses to check",
+    metaTitle: "Tata AIG MediCare Premier Waiting Period, Restore & Claim Rules",
+    description:
+      "What Tata AIG MediCare Premier's policy wording says about its 24-month pre-existing disease wait, restore benefit, cumulative bonus and claim deadlines, with clause numbers.",
+    targetQuery: "tata aig medicare premier waiting period",
+    updated: "2026-12-06",
+    shortAnswer:
+      "Tata AIG MediCare Premier has a shorter pre-existing disease wait than most: 24 months of continuous cover, the same as its specified-disease list. New illnesses are covered after 30 days. The base sum insured is restored once a year, but not for the first claim of the year. You must tell Tata AIG at least 48 hours before a planned admission and within 24 hours of an emergency one.",
+    facts: [
+      {
+        label: "Initial waiting period",
+        value: "30 days for illness. Accidents are covered from day 1. Waived if you have had continuous cover for more than 12 months.",
+        ref: "Excl03",
+      },
+      {
+        label: "Pre-existing diseases",
+        value: "24 months of continuous coverage.",
+        ref: "Excl01",
+      },
+      {
+        label: "Specified diseases and procedures",
+        value: "24 months of continuous coverage, except for accidents.",
+        ref: "Excl02",
+      },
+      {
+        label: "Pre- and post-hospitalisation",
+        value: "60 days before admission. After discharge: 90 days for sums insured up to ₹50 lakh, 200 days from ₹75 lakh.",
+        ref: "B2, B3",
+      },
+      {
+        label: "Restore",
+        value: "Base sum insured restored once a policy year when cover runs out. It never triggers for the first claim of the year, and a related illness qualifies only after 45 days from the earlier discharge.",
+        ref: "B7",
+      },
+      {
+        label: "Cumulative bonus",
+        value: "50% of base sum insured per claim-free year, up to 100%. After a year with a claim, it drops by 50% of the sum insured.",
+        ref: "B30",
+      },
+      {
+        label: "Claim notification",
+        value: "At least 48 hours before a planned admission. Within 24 hours of an emergency admission.",
+        ref: "Claims procedure, 1",
+      },
+      {
+        label: "Moratorium",
+        value: "After five continuous years of cover, the policy can't be contested for non-disclosure except for established fraud.",
+        ref: "12",
+      },
+    ],
+    watchOuts: [
+      "Restore doesn't help with a single big claim: it never triggers on the first claim of a policy year. A ₹10 lakh policy facing one ₹15 lakh bill still pays ₹10 lakh plus any bonus.",
+      "For the same illness, restore needs a 45-day gap from the earlier discharge.",
+      "Premiums are set by zone (Zone A includes Mumbai and Delhi NCR) based on your address, and the highest zone among insured family members applies.",
+      "Increasing the sum insured restarts the PED and 24-month waits for the extra amount.",
+      "PED cover after 24 months still depends on the condition being declared on your proposal form and accepted.",
+    ],
+    faqs: [
+      {
+        q: "What is the pre-existing disease waiting period in Tata AIG MediCare Premier?",
+        a: "24 months of continuous coverage under the wording for UIN TATHLIP26052V052526, shorter than the 36 months most policies use.",
+      },
+      {
+        q: "How does the restore benefit work in MediCare Premier?",
+        a: "Once a policy year, the base sum insured is restored when the sum insured and bonus run out. It doesn't apply to the first claim of the year, and for a related illness only after 45 days from the earlier discharge.",
+      },
+      {
+        q: "How soon must I inform Tata AIG about a hospitalisation?",
+        a: "At least 48 hours before a planned admission and within 24 hours of an emergency admission.",
+      },
+    ],
+    wording: {
+      label: "Tata AIG MediCare Premier policy wordings (UIN TATHLIP26052V052526)",
+      url: "https://www.tataaig.com/s3/tata_aig_medicare_premier_policy_wordings_781aa2fd94.pdf",
+    },
+  },
 ];
 
 export function getPolicy(slug: string): Policy | undefined {

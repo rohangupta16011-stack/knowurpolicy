@@ -14,6 +14,8 @@ import Footer from "@/components/Footer";
 import LegalDisclaimer from "@/components/LegalDisclaimer";
 import Nav from "@/components/Nav";
 import { FAQS, META_DESCRIPTION } from "@/lib/content";
+import { GUIDES } from "@/lib/guides";
+import { POLICIES } from "@/lib/policies";
 import { getPricingFromRequest, type PricingTier } from "@/lib/pricing";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 
@@ -30,6 +32,7 @@ export default function LandingPage() {
         <Features />
         <SamplePreview />
         <Pricing pricing={pricing} />
+        <Explained />
         <FAQ />
       </main>
       <Footer />
@@ -529,6 +532,71 @@ function FeatureItem({ children }: { children: React.ReactNode }) {
       <Check className="mt-0.5 h-4 w-4 flex-none text-flag-g-text" />
       <span>{children}</span>
     </li>
+  );
+}
+
+// Links into /policies and /guides so the content pages get crawled from the
+// homepage, not only from the footer.
+function Explained() {
+  return (
+    <section id="explained" className="mx-auto max-w-5xl px-6 pb-20">
+      <div className="mb-8 max-w-2xl">
+        <div className="text-xs font-semibold uppercase tracking-[0.18em] text-amber">
+          Free guides
+        </div>
+        <h2 className="mt-3 font-display text-3xl font-bold text-navy">
+          Popular policies and clauses, explained.
+        </h2>
+        <p className="mt-3 text-base text-navy-mid">
+          Waiting periods, room rent limits and claim deadlines from the
+          insurer&apos;s own policy wording, with clause numbers.
+        </p>
+      </div>
+      <div className="grid gap-8 sm:grid-cols-2">
+        <div>
+          <h3 className="text-sm font-semibold text-navy">Health policies</h3>
+          <ul className="mt-3 space-y-2 text-sm">
+            {POLICIES.map((p) => (
+              <li key={p.slug}>
+                <Link
+                  href={`/policies/${p.slug}`}
+                  className="text-navy-mid underline-offset-2 hover:text-amber hover:underline"
+                >
+                  {p.insurer} {p.name}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link
+            href="/policies"
+            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-amber"
+          >
+            All policies <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+        <div>
+          <h3 className="text-sm font-semibold text-navy">Clauses</h3>
+          <ul className="mt-3 space-y-2 text-sm">
+            {GUIDES.map((g) => (
+              <li key={g.slug}>
+                <Link
+                  href={`/guides/${g.slug}`}
+                  className="text-navy-mid underline-offset-2 hover:text-amber hover:underline"
+                >
+                  {g.title}
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <Link
+            href="/guides"
+            className="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-amber"
+          >
+            All guides <ArrowRight className="h-4 w-4" />
+          </Link>
+        </div>
+      </div>
+    </section>
   );
 }
 

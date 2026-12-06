@@ -943,11 +943,18 @@ function NextStepsBar({
   onReset: () => void;
 }) {
   const isPaid = creditType === "paid";
+  // Free previews show one item per section, so name how many red flags the
+  // user hasn't seen yet: that's the reason to get the full report.
+  const hiddenRed =
+    Math.max(0, analysis.not_covered.length - 1) +
+    Math.max(0, analysis.watch_list.length - 1);
   const hook = isPaid
     ? "Your full report is ready. Download the PDF, or jump back into the clauses above."
     : redCount === 0
       ? "Document looks standard. Get the full report to read every clause."
-      : `You have ${redCount} item${redCount === 1 ? "" : "s"} worth a closer look. Get the full report to read every clause.`;
+      : hiddenRed > 0
+        ? `We found ${redCount} red flag${redCount === 1 ? "" : "s"}. You've seen ${redCount - hiddenRed}; the other ${hiddenRed} ${hiddenRed === 1 ? "is" : "are"} in the full report.`
+        : `You have ${redCount} item${redCount === 1 ? "" : "s"} worth a closer look. Get the full report to read every clause.`;
 
   return (
     <div className="mt-8 rounded-lg border border-ink-12 bg-white p-6">
@@ -1089,7 +1096,8 @@ function DownloadCard({
   const isIncluded = downloadToken !== null;
 
   return (
-    <div className="mt-5 rounded-lg border border-ink-12 bg-white p-4">
+    // id is the scroll target of the "+N more" rows in preview sections.
+    <div id="download-card" className="mt-5 scroll-mt-24 rounded-lg border border-ink-12 bg-white p-4">
       <div className="flex items-center gap-2">
         <span className="grid h-8 w-8 flex-none place-items-center rounded-md bg-amber-soft text-amber">
           <Download className="h-4 w-4" />
@@ -1293,8 +1301,15 @@ function AccordionSection({
             className="flex w-full items-center justify-between border-t border-ink-12 bg-amber-soft/60 px-4 py-3 text-left text-xs font-semibold text-navy transition hover:bg-amber-soft"
           >
             <span>
-              + {hiddenCount} more {hiddenCount === 1 ? "item" : "items"} —
-              read in the full PDF
+              + {hiddenCount} more{" "}
+              {tone === "red"
+                ? hiddenCount === 1
+                  ? "red flag"
+                  : "red flags"
+                : hiddenCount === 1
+                  ? "item"
+                  : "items"}{" "}
+              — read in the full PDF
             </span>
             <span className="text-amber">Download →</span>
           </button>

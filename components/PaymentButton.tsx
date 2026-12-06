@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Check, CreditCard, Loader } from "lucide-react";
 
 declare global {
@@ -14,6 +14,16 @@ const RAZORPAY_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 type PaymentState = "idle" | "loading" | "success" | "error";
 
 export type Product = "analysis" | "download" | "qa";
+
+type OrderData = {
+  order_id: string;
+  amount: number;
+  currency: string;
+  key_id: string;
+  display_amount: string;
+  description: string;
+  product: Product;
+};
 
 export type VerifyResponse = {
   ok: true;
@@ -42,6 +52,12 @@ export default function PaymentButton({
   const [scriptLoaded, setScriptLoaded] = useState<boolean>(
     typeof window !== "undefined" && Boolean(window.Razorpay),
   );
+  // A fast double-click can fire twice before the disabled state renders.
+  const inFlight = useRef(false);
+  // The unpaid order from an earlier attempt. If the user closes checkout and
+  // tries again, we reopen the same Razorpay order instead of creating a new
+  // one, so retries don't leave abandoned "created" rows in payments.
+  const pendingOrder = useRef<{ key: string; data: OrderData } | null>(null);
 
   useEffect(() => {
     if (scriptLoaded || typeof window === "undefined") return;
@@ -65,34 +81,35 @@ export default function PaymentButton({
   }, [scriptLoaded]);
 
   async function handleClick() {
+    if (inFlight.current) return;
     if (!email) {
       setError("Email is required before payment.");
       return;
     }
+    inFlight.current = true;
     setError(null);
     setState("loading");
 
     try {
-      const orderRes = await fetch("/api/payment/order", {
-        method: "POST",
-        headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email, product }),
-      });
-      const orderData = (await orderRes.json()) as
-        | {
-            order_id: string;
-            amount: number;
-            currency: string;
-            key_id: string;
-            display_amount: string;
-            description: string;
-            product: Product;
-          }
-        | { error: string; message: string };
+      const orderKey = `${email}|${product}`;
+      let orderData =
+        pendingOrder.current?.key === orderKey ? pendingOrder.current.data : null;
+      if (!orderData) {
+        const orderRes = await fetch("/api/payment/order", {
+          method: "POST",
+          headers: { "content-type": "application/json" },
+          body: JSON.stringify({ email, product }),
+        });
+        const json = (await orderRes.json()) as
+          | OrderData
+          | { error: string; message: string };
 
-      if (!orderRes.ok || !("order_id" in orderData)) {
-        const msg = "message" in orderData ? orderData.message : "Couldn't start checkout";
-        throw new Error(msg);
+        if (!orderRes.ok || !("order_id" in json)) {
+          const msg = "message" in json ? json.message : "Couldn't start checkout";
+          throw new Error(msg);
+        }
+        orderData = json;
+        pendingOrder.current = { key: orderKey, data: json };
       }
 
       if (!window.Razorpay) {
@@ -114,6 +131,8 @@ export default function PaymentButton({
           },
         },
         handler: async (response) => {
+          // Razorpay has taken the payment, so this order can't be reused.
+          pendingOrder.current = null;
           try {
             const verifyRes = await fetch("/api/payment/verify", {
               method: "POST",
@@ -158,6 +177,8 @@ export default function PaymentButton({
     } catch (e) {
       setError(e instanceof Error ? e.message : "Something went wrong");
       setState("error");
+    } finally {
+      inFlight.current = false;
     }
   }
 

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { recordFirstSource } from "@/lib/attribution-server";
 import { analyseDocument } from "@/lib/claude";
 import { issueDownloadToken } from "@/lib/download-token";
 import { isDisposableEmail, normalizeEmail } from "@/lib/email-normalize";
@@ -95,6 +96,9 @@ export async function POST(req: NextRequest) {
         "consume_analysis_credit",
         { p_email: email },
       );
+      // The RPC creates the email_usage row on first use, so stamp the
+      // visitor's first-touch source now.
+      if (!error) await recordFirstSource(req, email);
       if (error) {
         // Don't block the user on a Supabase outage — log and proceed.
         console.error(`[analyze] gate rpc failed: ${error.message}`);

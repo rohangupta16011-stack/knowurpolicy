@@ -56,6 +56,10 @@ alter table email_usage add column if not exists qa_free_used boolean not null d
 alter table email_usage add column if not exists qa_paid_credits integer not null default 0 check (qa_paid_credits >= 0);
 alter table email_usage add column if not exists total_qa integer not null default 0 check (total_qa >= 0);
 alter table email_usage add column if not exists last_qa_at timestamptz;
+-- First-touch attribution (lib/attribution.ts), set once on the first analysis.
+alter table email_usage add column if not exists first_source text;
+alter table email_usage add column if not exists first_campaign text;
+alter table email_usage add column if not exists first_landing text;
 
 
 -- =============================================================================

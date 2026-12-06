@@ -12,6 +12,8 @@ export default function Footer() {
         <Logo size={16} />
         <span>© {new Date().getFullYear()} KnowUrPolicy. Built with care.</span>
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+          <Link href="/guides" className="hover:text-navy">Guides</Link>
+          <Link href="/policies" className="hover:text-navy">Policies</Link>
           <Link href="/privacy" className="hover:text-navy">Privacy</Link>
           <Link href="/terms" className="hover:text-navy">Terms</Link>
           <Link href="/refunds" className="hover:text-navy">Refunds</Link>

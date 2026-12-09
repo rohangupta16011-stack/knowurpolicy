@@ -9,9 +9,12 @@ Living document. Edit as reality changes. Updated 2026-05-26.
 **Baseline on 2026-12-09:** Search Console 1 click / 38 impressions in 28 days;
 0 new users and 0 orders in 30 days; Instagram @knowurpolicy 2 posts, 0 followers.
 
-**Revenue math.** ₹10,000/month ≈ 40 analyses at ₹99 (₹3,960) + 12 human-checked
-reviews at ₹499 (₹5,988). At ~3% visitor-to-paid, 40 analyses need ~1,300
-visitors/month to /analyze. The ₹499 tier is not built yet — owner decision.
+**Revenue math.** No high-priced tier (owner decision 2026-12-09: ₹499 review is
+too expensive). Using existing prices — analysis ₹99, PDF ₹49, Q&A ₹49 — and
+assuming ~1 in 3 buyers adds one ₹49 add-on, the average order is ~₹115, so
+₹10,000/month ≈ 87 orders. At ~3% visitor-to-paid that needs ~2,900
+visitors/month. Volume has to come from search + Instagram, so the target date
+moves to April 2027.
 
 **Wedge.** Indian health insurance clauses — the pages Google already shows us for
 (Tata AIG, HDFC ERGO, Care Supreme, "reasonable and customary"). Not "any document".
@@ -19,8 +22,8 @@ visitors/month to /analyze. The ₹499 tier is not built yet — owner decision.
 | Phase | Dates | Goal | Work |
 |---|---|---|---|
 | 1. First money | Dec 2026 | ₹2,000+, 10 real users | Direct outreach: LinkedIn posts, WhatsApp contacts with a renewal due; free first analysis as the hook |
-| 2. Content engine | Jan–Feb 2027 | 25 guides + 15 policy pages; 300 visitors/mo | 2 guides + 1 policy page a week; each guide becomes 1 Instagram reel + 1 carousel linking to it |
-| 3. Scale | Mar 2027 | ₹10,000/mo | Double down on whichever channel brought paying users (`first_source` in `email_usage`) |
+| 2. Content engine | Jan–Feb 2027 | 25 guides + 15 policy pages; 1,000 visitors/mo | 2 guides + 1 policy page a week; each guide becomes 1 Instagram reel + 1 carousel linking to it |
+| 3. Scale | Mar–Apr 2027 | ₹10,000/mo | Double down on whichever channel brought paying users (`first_source` in `email_usage`) |
 
 **Guide backlog (highest search intent first):** room rent limit ✅ (2026-12-09),
 co-payment, disease-wise sub-limits, moratorium period, cashless claim denied,

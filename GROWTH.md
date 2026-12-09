@@ -314,3 +314,9 @@ or the price is wrong.
 - Hiring (you can't afford it and you don't yet know what to delegate)
 
 If you find yourself doing any of these, redirect to the channel ladder.
+
+---
+
+## Weekly log
+
+- 2026-12-09: 0 new users this week (6 total), 0 orders, Rs 0 this week, Rs 0 month-to-date. No guides added: research sources (irdai.gov.in, business-standard.com, businesstoday.in and others) were unreachable from the agent session, so no claims could be verified. Co-payment and disease-wise sub-limits remain next in the backlog.

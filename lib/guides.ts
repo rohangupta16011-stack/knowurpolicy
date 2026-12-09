@@ -199,6 +199,104 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "room-rent-limit-proportionate-deduction",
+    title: "Room rent limit: how a small cap cuts your whole hospital bill",
+    metaTitle: "Room Rent Limit & Proportionate Deduction",
+    description:
+      "A 1% room rent cap doesn't just limit the room. Pick a costlier room and the insurer cuts surgeon, nursing and doctor fees in the same ratio. How it works.",
+    targetQuery: "room rent limit proportionate deduction health insurance",
+    updated: "2026-12-09",
+    shortAnswer:
+      "A room rent limit caps how much your health policy pays per day for the hospital room, often 1% of the sum insured for a normal room and 2% for ICU. If you take a room that costs more than the cap, many policies don't just make you pay the room difference: they cut other room-linked charges, such as surgeon, nursing and doctor fees, in the same ratio. This is called proportionate deduction. Under IRDAI's 2020 rules it cannot be applied to pharmacy and consumables, implants and medical devices, diagnostics, or ICU charges, or at hospitals that bill the same regardless of room category.",
+    sampleClause:
+      "Room, boarding and nursing expenses are payable up to 1% of the sum insured per day. If the insured person occupies a room category with a higher rent than eligible, all associated medical expenses shall be payable in the same proportion as the eligible room rent bears to the actual room rent.",
+    sections: [
+      {
+        heading: "What the clause actually does",
+        paragraphs: [
+          "The first half of the clause is a simple cap: the policy pays room rent up to a limit per day. The second half is the expensive part. Hospitals charge more for surgery, nursing and doctor visits when you're in a pricier room, so insurers reduce those \"associated medical expenses\" by the same ratio as your room overshoot.",
+          "The ratio is eligible room rent divided by actual room rent. If you're eligible for ₹5,000 a day and take a ₹8,000 room, the ratio is 5,000 ÷ 8,000 = 62.5%. The insurer pays 62.5% of the room and of every associated charge.",
+        ],
+      },
+      {
+        heading: "A worked example",
+        paragraphs: [
+          "Take a ₹5 lakh policy with a 1% room rent cap, so ₹5,000 a day. You're admitted for 3 days in an ₹8,000 single room. Illustrative bill:",
+        ],
+        bullets: [
+          "Room rent: ₹24,000 (3 days × ₹8,000)",
+          "Surgeon, nursing and consultation fees: ₹76,000",
+          "Medicines, implants and diagnostic tests: ₹50,000",
+          "Total bill: ₹1,50,000",
+          "Associated expenses (room + fees) = ₹1,00,000, paid at 62.5% = ₹62,500",
+          "Medicines, implants and diagnostics are not cut: ₹50,000 paid in full",
+          "Insurer pays ₹1,12,500. You pay ₹37,500, though the room overshoot alone was only ₹9,000.",
+        ],
+      },
+      {
+        heading: "What can't be cut",
+        paragraphs: [
+          "In June 2020 IRDAI changed its product filing guidelines so that pharmacy and consumables, implants and medical devices, and diagnostics are not treated as associated medical expenses, so they can't be proportionately deducted. Insurers were also told not to apply proportionate deduction to ICU charges, or at hospitals that don't charge differently by room category.",
+          "If a claim settlement letter shows a ratio cut on medicines, stents, lab tests or an ICU stay, ask the insurer in writing which clause it relied on.",
+        ],
+      },
+      {
+        heading: "Where it hides in your policy",
+        paragraphs: [
+          "Room rent limits sit in the policy schedule or the \"Benefits\" table, and the proportionate deduction wording is often in a footnote or under \"Sub-limits\" or \"Conditions\". The plan variant matters more than the product name: the same insurer can sell one version with no room cap and a cheaper \"Lite\" version with a 1% cap.",
+        ],
+        bullets: [
+          "Search the PDF for: room rent, room category, proportionate, associated medical expenses, single private room.",
+          "Check whether the limit is a rupee figure, a % of sum insured, or a room type (\"single private AC room\").",
+          "Check the ICU limit separately; it is often 2% of the sum insured.",
+        ],
+      },
+    ],
+    checklist: [
+      "Find your policy's room rent limit and write the rupee figure per day in your phone.",
+      "At admission, ask the hospital desk for the daily rent of each room category and pick one within your limit.",
+      "If only a costlier room is free, ask for it in writing that it was the only room available, and ask the insurer how it will be treated.",
+      "At renewal or porting, compare plans with \"no room rent limit\" or \"any room\"; the premium difference is often smaller than one proportionate cut.",
+      "Check your claim settlement letter for ratio cuts on medicines, implants, tests or ICU, which IRDAI rules don't allow.",
+    ],
+    faqs: [
+      {
+        q: "What is a room rent limit in health insurance?",
+        a: "It is the maximum your policy pays per day for the hospital room, set as a rupee amount, a percentage of the sum insured (commonly 1% for a normal room and 2% for ICU), or a room type such as a single private room.",
+      },
+      {
+        q: "What is proportionate deduction?",
+        a: "If you take a room costing more than your limit, the insurer pays room-linked charges such as surgeon, nursing and doctor fees in the same ratio as your eligible rent to the actual rent. A ₹5,000 limit and an ₹8,000 room means those charges are paid at 62.5%.",
+      },
+      {
+        q: "Is proportionate deduction applied to medicines and implants?",
+        a: "No. IRDAI's 2020 changes to its health product filing guidelines say pharmacy and consumables, implants and medical devices, and diagnostics are not associated medical expenses, so they cannot be proportionately deducted.",
+      },
+      {
+        q: "Does proportionate deduction apply to ICU stays?",
+        a: "IRDAI told insurers not to apply proportionate deduction to ICU charges. Your policy may still have a separate ICU rent limit, often 2% of the sum insured per day.",
+      },
+      {
+        q: "How do I avoid proportionate deduction?",
+        a: "Choose a room within your limit, or buy or port to a plan with no room rent limit. Check the plan variant carefully, because the same product can come in versions with and without a cap.",
+      },
+    ],
+    sources: [
+      {
+        label: "Business Standard: out-of-pocket expenses to fall after new IRDAI guidelines (June 2020)",
+        url: "https://www.business-standard.com/article/companies/out-of-pocket-expenses-of-policyholders-to-fall-after-new-irdai-guidelines-120061200007_1.html",
+      },
+      {
+        label: "TeamLease RegTech: IRDAI modifies product filing guidelines on proportionate deductions",
+        url: "https://teamleaseregtech.com/updates/article/9425/irdai-modifies-the-guidelines-on-product-filing-in-health-insurance-bu/",
+      },
+      {
+        label: "IRDAI Health Department: policyholder FAQs",
+        url: "https://irdai.gov.in/health-dept",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

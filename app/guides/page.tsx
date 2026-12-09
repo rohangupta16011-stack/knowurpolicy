@@ -6,7 +6,7 @@ import { GUIDES } from "@/lib/guides";
 export const metadata: Metadata = {
   title: "Health Insurance Clauses Explained in Plain English",
   description:
-    "Plain-English guides to the health insurance clauses that decide whether a claim gets paid: claim intimation deadlines, pre-existing disease waiting periods and more.",
+    "Plain-English guides to the health insurance clauses that decide if a claim is paid: claim intimation deadlines, pre-existing disease waits and more.",
   alternates: { canonical: "/guides" },
 };
 
@@ -37,6 +37,18 @@ export default function GuidesIndexPage() {
           </li>
         ))}
       </ul>
+      <p>
+        Want these clauses checked in your own policy?{" "}
+        <Link href="/" className="font-semibold text-navy underline hover:text-amber">
+          Upload your policy document
+        </Link>{" "}
+        for a clause-by-clause breakdown with risk flags. The first document is
+        free. You can also{" "}
+        <Link href="/policies" className="font-semibold text-navy underline hover:text-amber">
+          compare popular health plans
+        </Link>
+        .
+      </p>
     </LegalPageLayout>
   );
 }

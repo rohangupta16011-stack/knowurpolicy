@@ -54,3 +54,21 @@ Links to /guides/health-insurance-claim-intimation
 ## Cadence
 3 posts/week (Mon carousel, Wed reel, Fri carousel). Each new guide = 1 carousel + 1 reel.
 Reply to every comment within 24h; answer DM questions with the matching guide link.
+
+## Reply playbook (comments + DMs)
+Rohan approves every reply before it's sent. Aim to reply within 24h; the first hour after a post matters most.
+
+**Rules**
+- Answer only from facts on knowurpolicy.info (guides + policy pages). If we don't cover it: "Good question — we're writing a guide on this. Follow so you catch it."
+- Explain what a clause means; never tell someone which policy to buy, or that a claim will/won't be paid.
+- Never ask for policy numbers, phone numbers, medical details or documents in DMs. Point to the site's upload instead.
+- Pin the best question under each post. Turn repeated questions into the next carousel (add to GROWTH.md backlog).
+- Ignore/hide spam, "DM for collab" bots and loan/crypto links.
+
+**Templates**
+- *Thanks / great post:* "Glad it helped! Save it for your next renewal 🙌 Which clause should we break down next?"
+- *"Does my policy have this?":* "Depends on your plan variant. Search your policy PDF for '<keyword>', or upload it free at knowurpolicy.info and it'll flag it in 30 sec."
+- *Room rent:* "Check the 'Room rent' line in your policy schedule. If it says 1% of sum insured, pick a room within that per-day amount. Full worked example: knowurpolicy.info/guides/room-rent-limit-proportionate-deduction"
+- *Claim deadline:* "Most policies: 24h for emergency, 48–72h before planned. Inform in writing even if late. Guide: knowurpolicy.info/guides/health-insurance-claim-intimation"
+- *Pre-existing disease:* "If a doctor diagnosed or treated it in the 36 months before your policy, disclose it. Guide: knowurpolicy.info/guides/pre-existing-disease-waiting-period"
+- *Claim rejected (DM):* "Sorry you're dealing with this. Ask the insurer for the rejection in writing with the clause relied on, then escalate: grievance officer → Bima Bharosa → Insurance Ombudsman. We can't advise on individual claims, but the clause guides on knowurpolicy.info may help."

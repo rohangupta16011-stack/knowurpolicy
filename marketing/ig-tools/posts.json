@@ -1,0 +1,108 @@
+{
+ "claim-intimation": [
+  [
+   "Valid claim.<br>Rejected.",
+   "<p>Because nobody told the insurer <b class=a>within 24 hours</b>.</p><p>Here's the clause that does it →</p>",
+   true
+  ],
+  [
+   "The deadline",
+   "<p>Most Indian health policies say:</p><ul><li>Emergency admission: inform within <b>24 hours</b></li><li>Planned admission: at least <b>48–72 hours</b> before</li></ul>",
+   false
+  ],
+  [
+   "Where it hides",
+   "<p>Not in the exclusions list.</p><p>Look under <b>Claims Procedure</b> or <b>General Conditions</b>. Search the PDF for <b class=a>intimation</b> or <b class=a>notice of claim</b>.</p>",
+   false
+  ],
+  [
+   "When it bites",
+   "<p>Cashless at a network hospital? The hospital's request usually counts.</p><p><b>Reimbursement</b> claims are on you: non-network hospital, another city, a family member admitted.</p>",
+   false
+  ],
+  [
+   "Already late?",
+   "<p>Inform anyway, <b>in writing</b>, with the reason.</p><p>A 2011 IRDA circular tells insurers not to reject a claim only for delay without recording why, and to condone genuine delays.</p>",
+   false
+  ],
+  [
+   "Do this today",
+   "<ul><li>Find your policy's two deadlines</li><li>Save the insurer + TPA helpline next to your policy number</li><li>Intimate by email or app, so you have a timestamp</li></ul>",
+   false
+  ],
+  [
+   "Know your deadline?",
+   "<p>Upload your policy <b>free</b>.</p><p>Every clause in plain English, with risk flags, in 30 seconds.</p><p class=big><span class=a>Link in bio →</span></p>",
+   false
+  ]
+ ],
+ "pre-existing-disease": [
+  [
+   "Thyroid pill?<br>That's pre‑existing.",
+   "<p>Your insurer's definition is wider than you think.</p><p>And getting it wrong can cost you <b class=a>the whole claim</b> →</p>",
+   true
+  ],
+  [
+   "The 36-month test",
+   "<p>Under IRDAI's 2024 rules, it's pre-existing if, in the <b>36 months</b> before your policy, a doctor:</p><ul><li>diagnosed it, or</li><li>advised or gave treatment for it</li></ul>",
+   false
+  ],
+  [
+   "It catches a lot",
+   "<ul><li>Thyroid medicine you've taken for 2 years</li><li>BP your doctor told you to monitor</li><li>A knee problem a physio treated</li></ul>",
+   false
+  ],
+  [
+   "The wait",
+   "<p>IRDAI caps the waiting period at <b class=a>36 months</b>.</p><p>Many policies set 24 or 12. Older policies may still say 48: ask your insurer if the 36-month cap applies at renewal.</p>",
+   false
+  ],
+  [
+   "Don't hide it",
+   "<p>Hiding a condition doesn't skip the wait.</p><p>It gives the insurer grounds to <b>reject the claim</b>, and in the first 5 years, to contest the policy itself.</p>",
+   false
+  ],
+  [
+   "The 5-year shield",
+   "<p>After <b>60 continuous months</b> of cover, a policy or claim can't be contested for non-disclosure, except proven fraud.</p><p>A break in cover can restart the clock.</p>",
+   false
+  ],
+  [
+   "Buying or porting?",
+   "<p>List every diagnosis, medicine and doctor-advised treatment from the last 36 months. Answer every question on the form.</p><p class=big><span class=a>Check yours free →</span></p>",
+   false
+  ]
+ ],
+ "optima-variants": [
+  [
+   "Same insurer.<br>Same name.<br>Different cover.",
+   "<p>HDFC ERGO's Optima Secure comes in variants.</p><p>The room rent rule changes with the variant →</p>",
+   true
+  ],
+  [
+   "Optima Secure",
+   "<p>Standard plan:</p><p class=big>Room rent<br><span class=a>at actuals</span></p><p>No daily room cap.</p>",
+   false
+  ],
+  [
+   "Optima Lite",
+   "<p class=big>1% of base<br>sum insured<br><span class=a>per day</span></p><p>ICU: 2% per day.</p><p>₹10 lakh cover = up to ₹10,000 a day for the room.</p>",
+   false
+  ],
+  [
+   "Optima Select",
+   "<p>Room covered up to a</p><p class=big><span class=a>single private room</span></p><p>by default.</p>",
+   false
+  ],
+  [
+   "Why it matters",
+   "<p>Go above a room cap and many policies cut your surgeon, nursing and doctor fees <b>in the same ratio</b>.</p><p>That's proportionate deduction. A cheaper variant can cost you more in a claim.</p>",
+   false
+  ],
+  [
+   "Check the plan name",
+   "<p>The <b>plan variant</b> on your policy schedule matters more than the product name.</p><p>Compare plans and read your own: <b class=a>link in bio</b>.</p>",
+   false
+  ]
+ ]
+}

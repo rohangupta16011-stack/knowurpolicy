@@ -1,4 +1,18 @@
-# Instagram drafts — @knowurpolicy (not posted; for approval)
+# Instagram — @knowurpolicy
+
+## Post log
+| When (IST) | Type | Topic | Status |
+|---|---|---|---|
+| 2026-12-09 | Carousel (8) | Room rent ₹9,000 room / ₹37,500 bill | Posted |
+| 2026-12-10 19:00 | Reel (20s) | Room rent (slides as video) | Scheduled |
+| 2026-12-11 19:00 | Carousel (7) | 24-hour claim intimation | Scheduled |
+| 2026-12-14 19:00 | Carousel (7) | Pre-existing disease (36 months) | Scheduled |
+| 2026-12-16 19:00 | Carousel (6) | HDFC ERGO Optima variants room rent | Scheduled |
+
+Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
+Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).
+
+# Drafts
 
 ## Bio (150 chars max) — LIVE 2026-12-09 (bio link still www.knowurpolicy.info; change it in the app)
 Health insurance fine print, decoded 🇮🇳

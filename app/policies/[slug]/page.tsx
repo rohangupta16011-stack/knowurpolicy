@@ -29,7 +29,7 @@ export function generateMetadata({
       description: policy.description,
       modifiedTime: policy.updated,
     },
-    twitter: { title: policy.title, description: policy.description },
+    twitter: { card: "summary_large_image", title: policy.title, description: policy.description },
   };
 }
 

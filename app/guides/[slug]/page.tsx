@@ -28,7 +28,7 @@ export function generateMetadata({
       description: guide.description,
       modifiedTime: guide.updated,
     },
-    twitter: { title: guide.title, description: guide.description },
+    twitter: { card: "summary_large_image", title: guide.title, description: guide.description },
   };
 }
 

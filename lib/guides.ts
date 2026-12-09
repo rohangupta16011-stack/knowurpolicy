@@ -36,9 +36,9 @@ export const GUIDES: Guide[] = [
   {
     slug: "health-insurance-claim-intimation",
     title: "Claim intimation: the deadline that can sink a valid health insurance claim",
-    metaTitle: "Health Insurance Claim Intimation Deadline: 24 Hours Explained",
+    metaTitle: "Claim Intimation Deadline: The 24-Hour Rule",
     description:
-      "Most Indian health policies require you to inform the insurer within 24 hours of an emergency admission. What the claim intimation clause says, where it hides, and what to do if you're late.",
+      "Most Indian health policies require you to tell the insurer within 24 hours of an emergency admission. Where the clause hides and what to do if you're late.",
     targetQuery: "health insurance claim rejected late intimation",
     updated: "2026-11-15",
     shortAnswer:
@@ -121,9 +121,9 @@ export const GUIDES: Guide[] = [
   {
     slug: "pre-existing-disease-waiting-period",
     title: "Pre-existing disease in health insurance: what counts, and how long you wait",
-    metaTitle: "Pre-Existing Disease Waiting Period in Health Insurance (2024 IRDAI Rules)",
+    metaTitle: "Pre-Existing Disease Waiting Period (IRDAI)",
     description:
-      "Under IRDAI's 2024 rules a pre-existing disease is one diagnosed or treated in the 36 months before your policy, and the waiting period is capped at 36 months. What counts, what to disclose, and the 5-year moratorium.",
+      "Under IRDAI's 2024 rules, a pre-existing disease is one diagnosed or treated in the 36 months before your policy, and the wait is capped at 36 months.",
     targetQuery: "pre existing disease waiting period health insurance india",
     updated: "2026-11-15",
     shortAnswer:

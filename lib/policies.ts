@@ -43,9 +43,9 @@ export const POLICIES: Policy[] = [
     name: "ReAssure 2.0",
     uin: "NBHHLIP27054V032627",
     title: "Niva Bupa ReAssure 2.0: waiting periods, room rent and the clauses to check",
-    metaTitle: "Niva Bupa ReAssure 2.0 Waiting Period, Room Rent & Exclusions",
+    metaTitle: "Niva Bupa ReAssure 2.0 Waiting Period Rules",
     description:
-      "What Niva Bupa ReAssure 2.0's policy wording says about the pre-existing disease waiting period, the 24-month list, room category and proportionate deduction, in plain English with clause numbers.",
+      "What Niva Bupa ReAssure 2.0's wording says on the pre-existing disease wait, the 24-month list, room category and proportionate deduction, with clause numbers.",
     targetQuery: "niva bupa reassure 2.0 waiting period",
     updated: "2026-12-02",
     shortAnswer:
@@ -123,9 +123,9 @@ export const POLICIES: Policy[] = [
     name: "my:Optima Secure",
     uin: "HDFHLIP25041V062425",
     title: "HDFC ERGO Optima Secure: waiting periods, room rent and the clauses to check",
-    metaTitle: "HDFC ERGO Optima Secure Waiting Period, Room Rent & Claim Rules",
+    metaTitle: "HDFC ERGO Optima Secure Waiting Period Rules",
     description:
-      "What HDFC ERGO my:Optima Secure's policy wording says about the PED waiting period, room rent by plan, proportionate deduction and claim deadlines, in plain English with clause numbers.",
+      "What HDFC ERGO my:Optima Secure's wording says on the PED wait, room rent by plan, proportionate deduction and claim deadlines, with clause numbers.",
     targetQuery: "hdfc ergo optima secure waiting period",
     updated: "2026-12-02",
     shortAnswer:
@@ -208,9 +208,9 @@ export const POLICIES: Policy[] = [
     name: "Star Comprehensive",
     uin: "SHAHLIP26044V092526",
     title: "Star Health Comprehensive: waiting periods, room rent and the clauses to check",
-    metaTitle: "Star Comprehensive Waiting Period, Room Rent & Co-payment Explained",
+    metaTitle: "Star Comprehensive Waiting Period & Co-payment",
     description:
-      "What the Star Comprehensive Insurance Policy wording (V.24) says about the pre-existing disease waiting period, the PED buy-back, room rent, the age-61 co-payment and claim deadlines, with clause numbers.",
+      "What Star Comprehensive (V.24) says on the PED waiting period, PED buy-back, room rent, the age-61 co-payment and claim deadlines, with clause numbers.",
     targetQuery: "star comprehensive policy waiting period",
     updated: "2026-12-06",
     shortAnswer:
@@ -303,9 +303,9 @@ export const POLICIES: Policy[] = [
     name: "Care Supreme",
     uin: "CHIHLIP27061V032627",
     title: "Care Supreme: waiting periods, room rent and the hidden co-payments",
-    metaTitle: "Care Supreme Waiting Period, Room Rent & Co-payment Explained",
+    metaTitle: "Care Supreme Waiting Period, Room Rent & Co-pay",
     description:
-      "What Care Health's Care Supreme policy wording says about the PED waiting period, room rent, the discount options that add a 10% or 20% co-payment, and claim deadlines, with clause numbers.",
+      "What Care Supreme's policy wording says on the PED waiting period, room rent, the discount options that add a 10% or 20% co-payment, and claim deadlines.",
     targetQuery: "care supreme waiting period",
     updated: "2026-12-06",
     shortAnswer:
@@ -393,9 +393,9 @@ export const POLICIES: Policy[] = [
     name: "MediCare Premier",
     uin: "TATHLIP26052V052526",
     title: "Tata AIG MediCare Premier: waiting periods, restore and the clauses to check",
-    metaTitle: "Tata AIG MediCare Premier Waiting Period, Restore & Claim Rules",
+    metaTitle: "Tata AIG MediCare Premier Waiting Period Rules",
     description:
-      "What Tata AIG MediCare Premier's policy wording says about its 24-month pre-existing disease wait, restore benefit, cumulative bonus and claim deadlines, with clause numbers.",
+      "What Tata AIG MediCare Premier's wording says on its 24-month pre-existing disease wait, restore benefit, cumulative bonus and claim deadlines.",
     targetQuery: "tata aig medicare premier waiting period",
     updated: "2026-12-06",
     shortAnswer:

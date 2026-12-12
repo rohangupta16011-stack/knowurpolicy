@@ -13,17 +13,17 @@ import sys, json, os, re, subprocess
 CH = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 CSS = """*{margin:0;box-sizing:border-box}
 body{width:1080px;height:1920px;background:#0A2540;color:#FAF8F5;font-family:'Helvetica Neue',Arial,sans-serif;overflow:hidden;position:relative}
-.top{position:absolute;top:150px;left:90px;right:90px;display:flex;justify-content:space-between;font-weight:700;font-size:36px;color:#F5C77E}
+.top{position:absolute;top:300px;left:130px;right:150px;display:flex;justify-content:space-between;font-weight:700;font-size:36px;color:#F5C77E}
 .top span{color:#8FA3B8}
-.wrap{position:absolute;top:330px;bottom:520px;left:90px;right:90px;display:flex;flex-direction:column;justify-content:center}
-.t{font-family:'Arial Black','Helvetica Neue',sans-serif;font-weight:900;font-size:86px;line-height:1.15;letter-spacing:-1px}
-.hook .t{font-size:104px}
+.wrap{position:absolute;top:420px;bottom:690px;left:130px;right:150px;display:flex;flex-direction:column;justify-content:center}
+.t{font-family:'Arial Black','Helvetica Neue',sans-serif;font-weight:900;font-size:78px;line-height:1.15;letter-spacing:-1px}
+.hook .t{font-size:92px}
 .t p{margin-bottom:34px}
 .a{color:#F5A524}
 .s{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-weight:500;font-size:50px;line-height:1.35;color:#C9D4E0;margin-top:10px}
-.big{font-size:150px;color:#F5A524;display:block;line-height:1.05}
+.big{font-size:136px;color:#F5A524;display:block;line-height:1.05}
 .bar{position:absolute;top:0;left:0;height:14px;background:#F5A524}
-.foot{position:absolute;bottom:430px;left:90px;font-size:36px;font-weight:700;color:#8FA3B8}
+.foot{position:absolute;bottom:600px;left:130px;font-size:36px;font-weight:700;color:#8FA3B8}
 """
 
 def words(html):

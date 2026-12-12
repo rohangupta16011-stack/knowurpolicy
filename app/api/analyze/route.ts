@@ -87,7 +87,7 @@ export async function POST(req: NextRequest) {
   // Supabase is wired). With Supabase, atomic SQL function decides whether
   // this is a free analysis, paid, or needs payment.
   // We track the credit type because paid users get the full on-screen
-  // report + an included PDF download token (no extra ₹49 paywall) -- see
+  // report + an included PDF download token (no extra ₹9 paywall) -- see
   // the response below.
   let creditType: "free" | "paid" = "free";
   if (isSupabaseConfigured()) {

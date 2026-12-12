@@ -41,7 +41,7 @@ export const META_TITLE =
   "KnowUrPolicy — AI Contract & Policy Analyser, Free";
 
 export const META_DESCRIPTION =
-  "Upload any policy, contract, lease or NDA and get a plain-English, clause-by-clause breakdown with risk flags in 30 seconds. First doc free, ₹99 after.";
+  "Upload any policy, contract, lease or NDA and get a plain-English, clause-by-clause breakdown with risk flags in 30 seconds. First doc free, ₹19 after.";
 
 export const META_KEYWORDS = [
   "AI contract analyser",

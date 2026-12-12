@@ -15,14 +15,14 @@ export type PricingTier = {
   symbol: "$" | "₹";
   /** numeric price per document analysis, in the currency above */
   perDoc: number;
-  /** formatted price for display, e.g. "$2.99" or "₹99" */
+  /** formatted price for display, e.g. "$2.99" or "₹19" */
   perDocDisplay: string;
   /** equivalent in USD, for backend reconciliation */
   perDocUsdEquivalent: number;
   /** PDF download price — must be ≥ Razorpay minimum (100 smallest units)
    *  and < perDoc */
   downloadPerDoc: number;
-  /** formatted download price, e.g. "$1.49" or "₹49" */
+  /** formatted download price, e.g. "$1.49" or "₹9" */
   downloadPerDocDisplay: string;
   /** Bundle of follow-up Q&A questions purchased together (one charge,
    *  multiple questions credited). Priced at the same tier as the PDF
@@ -52,11 +52,11 @@ const TIER2_INR: PricingTier = {
   tier: "tier2",
   currency: "INR",
   symbol: "₹",
-  perDoc: 99,
-  perDocDisplay: "₹99",
-  perDocUsdEquivalent: 1.19, // ~₹83/USD as of 2026
-  downloadPerDoc: 49, // half of analysis
-  downloadPerDocDisplay: "₹49",
+  perDoc: 19,
+  perDocDisplay: "₹19",
+  perDocUsdEquivalent: 0.23, // ~₹83/USD as of 2026
+  downloadPerDoc: 9,
+  downloadPerDocDisplay: "₹9",
   qaBundlePrice: 49,
   qaBundlePriceDisplay: "₹49",
   qaBundleSize: QA_BUNDLE_SIZE,

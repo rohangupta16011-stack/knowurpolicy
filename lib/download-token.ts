@@ -10,7 +10,7 @@ import crypto from "node:crypto";
 
 // 60 min window. Long enough that paid-analysis users (who get the token at
 // analysis time, not at a separate payment) have time to read the on-screen
-// report before grabbing the PDF. Free users who pay ₹49 download
+// report before grabbing the PDF. Free users who pay ₹9 download
 // immediately, so 60 min is generous either way.
 const TTL_MS = 60 * 60 * 1000;
 

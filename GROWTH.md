@@ -10,11 +10,11 @@ Living document. Edit as reality changes. Updated 2026-05-26.
 0 new users and 0 orders in 30 days; Instagram @knowurpolicy 2 posts, 0 followers.
 
 **Revenue math.** No high-priced tier (owner decision 2026-12-09: ₹499 review is
-too expensive). Using existing prices — analysis ₹99, PDF ₹49, Q&A ₹49 — and
-assuming ~1 in 3 buyers adds one ₹49 add-on, the average order is ~₹115, so
-₹10,000/month ≈ 87 orders. At ~3% visitor-to-paid that needs ~2,900
-visitors/month. Volume has to come from search + Instagram, so the target date
-moves to April 2027.
+too expensive). Owner cut prices on 2026-12-12: analysis ₹99 → ₹19, PDF of a free
+analysis ₹49 → ₹9 (Q&A bundle unchanged at ₹49). Assuming ~1 in 3 buyers adds a
+₹9 PDF, the average order is ~₹22, so ₹10,000/month ≈ 455 orders. At ~3%
+visitor-to-paid that needs ~15,000 visitors/month (was ~2,900 at ₹99), unless
+the lower price lifts conversion a lot. Track conversion before and after the cut.
 
 **Wedge.** Indian health insurance clauses — the pages Google already shows us for
 (Tata AIG, HDFC ERGO, Care Supreme, "reasonable and customary"). Not "any document".

@@ -126,12 +126,12 @@ export default function TermsPage() {
           per email address).
         </li>
         <li>
-          <strong>Additional analyses</strong> — ₹99 (India), $2.99 (United
+          <strong>Additional analyses</strong> — ₹19 (India), $2.99 (United
           States, European Union, United Kingdom), or $1.49 (rest of world)
           per document.
         </li>
         <li>
-          <strong>Downloadable PDF of an analysis</strong> — ₹49 (India),
+          <strong>Downloadable PDF of an analysis</strong> — ₹9 (India),
           $1.49 (United States, European Union, United Kingdom), or $1.00
           (rest of world) per download.
         </li>

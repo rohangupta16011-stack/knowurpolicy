@@ -10,7 +10,7 @@ export const metadata: Metadata = {
   // (`%s — KnowUrPolicy`), so just provide the page-specific portion.
   title: "Upload a Contract, Policy or Legal Document",
   description:
-    "Sign in with Google, upload your PDF, and get a plain-English clause-by-clause breakdown in 30 seconds. First analysis free; ₹99 each after.",
+    "Sign in with Google, upload your PDF, and get a plain-English clause-by-clause breakdown in 30 seconds. First analysis free; ₹19 each after.",
   alternates: { canonical: "/analyze" },
 };
 

@@ -49,7 +49,7 @@ type Stage =
       // Sent back with each Q&A request so the server can answer without storage.
       documentText: string;
       pricing: PricingTier;
-      /** "paid" means the user paid ₹99 for this analysis — they see the
+      /** "paid" means the user paid ₹19 for this analysis — they see the
        *  full report (no preview gating) and get a download token for the
        *  PDF at no extra cost. "free" preserves the original
        *  preview-plus-paywall behaviour. */
@@ -1041,7 +1041,7 @@ function DownloadCard({
   analysis: AnalysisResult;
   filename: string;
   pricing: PricingTier;
-  /** When non-null, the analysis was paid (₹99) and the PDF is included. We
+  /** When non-null, the analysis was paid (₹19) and the PDF is included. We
    *  render an immediate "Download now" button instead of the Razorpay
    *  paywall. Null for free-tier analyses (paywall path). */
   downloadToken: string | null;

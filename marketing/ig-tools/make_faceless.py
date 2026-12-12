@@ -53,7 +53,7 @@ def render(rid, reel, out, tmp):
     args, fc = [], []
     for i, (j, d) in enumerate(zip(jpgs, durs)):
         frames_n = int((d + fade) * 30)
-        args += ["-loop", "1", "-t", str(d + fade), "-i", j]
+        args += ["-i", j]  # single image; zoompan below emits exactly frames_n frames
         fc.append(f"[{i}]scale=1188:2112,zoompan=z='min(1+0.0006*on,1.06)':x='iw/2-(iw/zoom/2)':"
                   f"y='ih/2-(ih/zoom/2)':d={frames_n}:s=1080x1920:fps=30,setsar=1,format=yuv420p[v{i}]")
     prev, off = "v0", durs[0]

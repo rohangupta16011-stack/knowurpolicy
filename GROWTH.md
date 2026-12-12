@@ -26,7 +26,7 @@ the lower price lifts conversion a lot. Track conversion before and after the cu
 | 3. Scale | Mar–Apr 2027 | ₹10,000/mo | Double down on whichever channel brought paying users (`first_source` in `email_usage`) |
 
 **Guide backlog (highest search intent first):** room rent limit ✅ (2026-12-09),
-co-payment, disease-wise sub-limits, moratorium period, cashless claim denied,
+co-payment ✅ (2026-12-12), disease-wise sub-limits, moratorium period, cashless claim denied,
 consumables / non-payable items, restore benefit, porting a policy,
 "reasonable and customary" charges, claim rejection appeal (Ombudsman).
 

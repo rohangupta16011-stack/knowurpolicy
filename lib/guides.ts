@@ -297,6 +297,107 @@ export const GUIDES: Guide[] = [
       },
     ],
   },
+  {
+    slug: "co-payment-health-insurance",
+    title: "Co-payment: the clause that makes you pay a share of every claim",
+    metaTitle: "Co-Payment in Health Insurance, Explained",
+    description:
+      "A 20% co-pay means you pay 20% of every admissible claim yourself, cashless or not. How co-pay works, where it hides, and how it differs from a deductible.",
+    targetQuery: "co payment in health insurance meaning",
+    updated: "2026-12-12",
+    shortAnswer:
+      "Co-payment (co-pay) is a cost-sharing clause: you pay a fixed percentage of every admissible claim and the insurer pays the rest. With a 20% co-pay on a ₹2 lakh admissible claim, you pay ₹40,000. It applies to cashless and reimbursement claims alike, and it does not reduce your sum insured. Co-pay is common in senior citizen plans (often 10–20%), and some policies add it only in certain cases, such as treatment in a costlier city zone or above a certain age. Some insurers let you remove it for a higher premium.",
+    sampleClause:
+      "Co-payment: Each admissible claim under this policy shall be subject to a co-payment of 20%, which shall be borne by the insured person. The co-payment shall apply after all other applicable limits and deductions, and shall not reduce the sum insured.",
+    sections: [
+      {
+        heading: "What the clause actually does",
+        paragraphs: [
+          "IRDAI's standard definitions describe co-payment as a cost-sharing requirement where the insured person bears a specified percentage of the admissible claim amount, and it does not reduce the sum insured. In plain terms: for every claim, a fixed share comes out of your pocket.",
+          "The key word is \"admissible\". The co-pay is worked out on what the insurer has agreed to pay, after non-payable items, sub-limits and any room rent cut. So co-pay stacks on top of every other deduction rather than replacing them.",
+        ],
+      },
+      {
+        heading: "A worked example",
+        paragraphs: [
+          "Take a senior citizen plan with a 20% co-pay. The hospital bill is ₹2,30,000. Illustrative claim:",
+        ],
+        bullets: [
+          "Hospital bill: ₹2,30,000",
+          "Non-payable items (gloves, admission kit, etc.): ₹30,000, not paid",
+          "Admissible claim: ₹2,00,000",
+          "Co-pay at 20%: ₹40,000, paid by you",
+          "Insurer pays ₹1,60,000. You pay ₹70,000 in total (₹30,000 non-payables + ₹40,000 co-pay).",
+        ],
+      },
+      {
+        heading: "Co-pay vs deductible",
+        paragraphs: [
+          "They sound alike but work differently. A deductible is a fixed rupee amount you pay before the insurer pays anything, for example the first ₹50,000 in a year. A co-pay is a percentage of every claim, with no upper limit, so it grows as the bill grows.",
+          "On a big claim, a 20% co-pay can cost far more than a fixed deductible. That's why some advisers suggest a deductible over a co-pay when choosing a cheaper senior plan.",
+        ],
+      },
+      {
+        heading: "Where it hides in your policy",
+        paragraphs: [
+          "Co-pay is usually listed in the policy schedule or the benefits table, but conditional co-pays are often buried in the claims or general conditions section.",
+        ],
+        bullets: [
+          "Search the PDF for: co-payment, co-pay, cost sharing, zone, age at entry.",
+          "Age-based co-pay: applies once the insured person is above a certain age, or for people who joined above that age.",
+          "Zone-based co-pay: applies if you buy at a cheaper city's rate and get treated in a costlier city.",
+          "Network co-pay: some plans add a co-pay for treatment at a non-network hospital.",
+        ],
+      },
+    ],
+    checklist: [
+      "Find the co-pay percentage in your policy schedule and note which situations trigger it.",
+      "Check for conditional co-pays: age, zone, non-network hospital or specific diseases.",
+      "Work out what your share would be on a ₹2–3 lakh claim, so the number isn't a surprise.",
+      "At renewal, ask your insurer whether the co-pay can be waived and what that adds to the premium.",
+      "On a claim settlement letter, check that the co-pay was applied to the admissible amount, not the full bill.",
+    ],
+    faqs: [
+      {
+        q: "What is co-payment in health insurance?",
+        a: "It is a clause where you pay a fixed percentage of every admissible claim yourself. With a 20% co-pay, the insurer pays 80% of the admissible amount and you pay 20%.",
+      },
+      {
+        q: "Does co-payment apply to cashless claims?",
+        a: "Yes. If your policy has a co-pay, it applies to cashless and reimbursement claims alike. At a cashless discharge, the hospital collects your share from you.",
+      },
+      {
+        q: "Does co-payment reduce my sum insured?",
+        a: "No. IRDAI's standard definition says a co-payment does not reduce the sum insured. Only the amount the insurer actually pays counts against it.",
+      },
+      {
+        q: "Is co-payment compulsory for senior citizens?",
+        a: "Not always. Many senior citizen plans include a co-pay, commonly 10–20%, but some plans have none or let you remove it for a higher premium. Check your plan's wording.",
+      },
+      {
+        q: "What's the difference between co-pay and a deductible?",
+        a: "A deductible is a fixed rupee amount you pay before the insurer pays. A co-pay is a percentage of every claim, so it rises as the bill rises.",
+      },
+    ],
+    sources: [
+      {
+        label: "IRDA standard definitions of terms in health insurance (2013), co-payment",
+        url: "https://www.healthindiatpa.com/Downloads/IRDA_Standard_Definitions.pdf",
+      },
+      {
+        label: "Business Standard: what is the co-pay option in senior citizen health insurance (Aug 2024)",
+        url: "https://www.business-standard.com/finance/personal-finance/what-is-the-co-pay-option-in-senior-citizen-health-insurance-124081401070_1.html",
+      },
+      {
+        label: "Business Standard: prefer deductible over co-pay in senior citizen health cover",
+        url: "https://www.business-standard.com/finance/personal-finance/prefer-deductible-over-co-pay-in-senior-citizen-health-insurance-cover-123100901045_1.html",
+      },
+      {
+        label: "IRDAI Health Department: policyholder FAQs",
+        url: "https://irdai.gov.in/health-dept",
+      },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {

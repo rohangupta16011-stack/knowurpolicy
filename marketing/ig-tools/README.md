@@ -18,6 +18,7 @@ Scripts live in `faceless.json` (`{id: {title, frames: [html, ...]}}`; frame 1 =
 Animated (HyperFrames, word-by-word reveal; project in `../reels-hf`, needs Node 22.19+ and ffmpeg):
 ```
 python3 -I build_hf.py faceless.json <id> ../reels-hf
+export HYPERFRAMES_FFPROBE_PATH=~/Developer/.tools/ffprobe/node_modules/ffprobe-static/bin/darwin/arm64/ffprobe HYPERFRAMES_FFMPEG_PATH=/usr/local/bin/ffmpeg
 cd ../reels-hf && npx -y hyperframes@0.10.36 check && npx -y hyperframes@0.10.36 render -q delivery -o "<out>/<id>.mp4"
 ```
 Static fallback (no Node): `python3 -I make_faceless.py faceless.json "<out dir>" "<tmp>" [id ...]`

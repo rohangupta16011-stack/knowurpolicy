@@ -8,6 +8,8 @@
 | 2026-12-11 19:00 | Carousel (7) | 24-hour claim intimation | Scheduled |
 | 2026-12-14 19:00 | Carousel (7) | Pre-existing disease (36 months) | Scheduled |
 | 2026-12-16 19:00 | Carousel (6) | HDFC ERGO Optima variants room rent | Scheduled |
+| 2026-12-18 19:00 | Carousel (7) | Co-payment ₹40,000 | Ready (IG Posts/co-payment) |
+| 2026-12-20 19:00 | Reel (≈20s) | Co-payment (slides as video) | Ready (IG Posts/reel-co-payment.mp4) |
 
 Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
 Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).
@@ -50,6 +52,10 @@ Links to /guides/health-insurance-claim-intimation
 4. Missed it? Intimate anyway, in writing, with the reason. IRDA told insurers not to reject only for delay without recording why.
 5. Do this today: save your insurer + TPA helpline next to your policy number.
 6. Check your policy's deadline free → link in bio.
+
+## Co-payment carousel — links to /guides/co-payment-health-insurance
+**Caption:** Approved claim, ₹40,000 still out of your pocket. That's co-payment: a fixed % of every claim you pay yourself, cashless included. Common in senior citizen plans. Check your parents' policy for "co-payment" today, and save this. Full worked example: link in bio.
+#healthinsurance #seniorcitizens #insuranceindia #personalfinanceindia #moneytips
 
 ## Cadence
 3 posts/week (Mon carousel, Wed reel, Fri carousel). Each new guide = 1 carousel + 1 reel.

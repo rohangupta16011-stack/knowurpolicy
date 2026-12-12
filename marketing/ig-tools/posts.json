@@ -104,5 +104,42 @@
    "<p>The <b>plan variant</b> on your policy schedule matters more than the product name.</p><p>Compare plans and read your own: <b class=a>link in bio</b>.</p>",
    false
   ]
+ ],
+ "co-payment": [
+  [
+   "Your claim is approved.<br>You still pay<br><span class=a>₹40,000.</span>",
+   "<p>Blame one word in your policy: <b>co‑payment</b>.</p><p>Here's how it works →</p>",
+   true
+  ],
+  [
+   "What co‑pay means",
+   "<p>You pay a <b>fixed %</b> of every claim yourself.</p><p class=big><span class=a>20% co‑pay</span></p><p>= the insurer pays 80%, you pay 20%.</p>",
+   false
+  ],
+  [
+   "The maths",
+   "<p>Hospital bill: ₹2,30,000</p><p>Non-payables cut: ₹30,000</p><p>Admissible claim: ₹2,00,000</p><p>Your 20% co‑pay: <b class=a>₹40,000</b></p><p>Insurer pays ₹1,60,000.<br>You pay ₹70,000 in total.</p>",
+   false
+  ],
+  [
+   "It applies everywhere",
+   "<ul><li>Cashless claims too</li><li>Every claim, not once a year</li><li>On top of room rent and other cuts</li></ul>",
+   false
+  ],
+  [
+   "Where it hides",
+   "<p>Common in <b>senior citizen plans</b>, often 10–20%.</p><p>Also check for co‑pay that kicks in by <b>age</b>, <b>city zone</b> or <b>non-network hospital</b>.</p>",
+   false
+  ],
+  [
+   "Co‑pay ≠ deductible",
+   "<p><b>Deductible:</b> a fixed amount you pay first.</p><p><b>Co‑pay:</b> a % of every claim. It grows with the bill.</p>",
+   false
+  ],
+  [
+   "Check yours",
+   "<p>Search your policy for <b>\"co‑payment\"</b>.</p><p>Or upload it and get every clause explained: <b class=a>first check free, link in bio</b>.</p>",
+   false
+  ]
  ]
 }

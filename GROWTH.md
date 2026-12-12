@@ -11,7 +11,7 @@ Living document. Edit as reality changes. Updated 2026-05-26.
 
 **Revenue math.** No high-priced tier (owner decision 2026-12-09: ₹499 review is
 too expensive). Owner cut prices on 2026-12-12: analysis ₹99 → ₹19, PDF of a free
-analysis ₹49 → ₹9 (Q&A bundle unchanged at ₹49). Assuming ~1 in 3 buyers adds a
+analysis ₹49 → ₹9 and the 5-question Q&A bundle ₹49 → ₹9. Assuming ~1 in 3 buyers adds a
 ₹9 PDF, the average order is ~₹22, so ₹10,000/month ≈ 455 orders. At ~3%
 visitor-to-paid that needs ~15,000 visitors/month (was ~2,900 at ₹99), unless
 the lower price lifts conversion a lot. Track conversion before and after the cut.

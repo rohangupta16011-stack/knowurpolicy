@@ -57,8 +57,8 @@ const TIER2_INR: PricingTier = {
   perDocUsdEquivalent: 0.23, // ~₹83/USD as of 2026
   downloadPerDoc: 9,
   downloadPerDocDisplay: "₹9",
-  qaBundlePrice: 49,
-  qaBundlePriceDisplay: "₹49",
+  qaBundlePrice: 9,
+  qaBundlePriceDisplay: "₹9",
   qaBundleSize: QA_BUNDLE_SIZE,
 };
 

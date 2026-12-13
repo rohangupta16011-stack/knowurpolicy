@@ -12,6 +12,7 @@
 | 2026-12-20 19:00 | Reel (≈20s) | Co-payment (slides as video) | Ready (IG Posts/reel-co-payment.mp4) |
 
 Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
+Facebook Page "Knowurpolicy" (profile.php?id=61593974492911): 2026-12-13 invited all 870 FB friends; new bio + cover (IG Posts/fb-cover.jpg); cross-posted room-rent carousel + Reel. Replace "link in bio" with the guide URL on FB.
 Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).
 
 # Drafts

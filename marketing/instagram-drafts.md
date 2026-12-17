@@ -8,12 +8,16 @@
 | 2026-12-11 19:00 | Carousel (7) | 24-hour claim intimation | Scheduled |
 | 2026-12-14 19:00 | Carousel (7) | Pre-existing disease (36 months) | Scheduled |
 | 2026-12-16 19:00 | Carousel (6) | HDFC ERGO Optima variants room rent | Scheduled |
-| 2026-12-18 19:00 | Carousel (7) | Co-payment ₹40,000 | Ready (IG Posts/co-payment) |
+| 2026-12-18 19:00 | Carousel v2 (6) | Co-payment ₹40,000 | Scheduled |
+| 2026-12-19 19:00 | Carousel v2 (6) | Pre-existing disease (repost, v2) | Scheduled |
+| 2026-12-20 13:00 | Carousel v2 (5) | Optima variants (repost, v2) | Scheduled |
 | 2026-12-20 19:00 | Reel (≈20s) | Co-payment (slides as video) | Ready (IG Posts/reel-co-payment.mp4) |
+| 2026-12-22 19:00 | Carousel v2 (6) | Room rent (repost, v2) | Scheduled |
+| 2026-12-24 19:00 | Carousel v2 (7) | Claim intimation (repost, v2) | Scheduled |
 
 Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
 Facebook Page "Knowurpolicy" (profile.php?id=61593974492911): 2026-12-13 invited all 870 FB friends; new bio + cover (IG Posts/fb-cover.jpg); cross-posted room-rent carousel + Reel. Replace "link in bio" with the guide URL on FB.
-Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).
+v1 versions of room rent, claim intimation, pre-existing and Optima are still live: archive them in the app (web has no Archive). Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).
 
 # Drafts
 

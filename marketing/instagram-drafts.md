@@ -27,6 +27,8 @@
 
 Cadence (agreed 2026-12-17): 1 feed post/day at 19:00 + 3 Stories + 1 manual comment block. Not 5 feed posts/day. IG web scheduling only reaches ~29 days ahead. Next unscheduled faceless Reels: 06,07,09-25,27,28,30-32,34,35,38-40 in IG Posts/faceless.
 
+2026-12-17: rewrote captions of the 2 Sept posts (claim intimation, pre-existing) in the short format; PED caption corrected from 48 to 36 months (IRDAI 2024). Room rent Reel (Dec 10) caption already in format.
+
 Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
 Facebook Page "Knowurpolicy" (profile.php?id=61593974492911): 2026-12-13 invited all 870 FB friends; new bio + cover (IG Posts/fb-cover.jpg); cross-posted room-rent carousel + Reel. Replace "link in bio" with the guide URL on FB.
 v1 versions of room rent, claim intimation, pre-existing and Optima are still live: archive them in the app (web has no Archive). Slides and reels: `marketing/ig-tools/` (images in the Desktop "IG Posts" folder).

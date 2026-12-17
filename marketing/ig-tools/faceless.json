@@ -1,65 +1,395 @@
 {
- "01-room-rent": {"title": "Room rent ka trap", "frames": [
-  "₹9,000 extra ka room liya…<p>bill aaya <span class=a>₹37,500</span> extra 😳</p>",
-  "Policy mein <span class=a>room rent limit</span> hoti hai<span class=s>Aksar sum insured ka 1% per day</span>",
-  "₹5 lakh cover<p>= <span class=a>₹5,000/day</span> ka room</p>",
-  "Aapne liya ₹8,000 ka room<span class=s>Insurer dega sirf 5,000 ÷ 8,000</span><span class=big>62.5%</span>",
-  "Sirf room ka nahi…<p><span class=a>Doctor, surgeon, nursing</span> sab pe cut</p><span class=s>Isko kehte hain proportionate deduction</span>",
-  "Admission se pehle<p>apni limit <span class=a>check karo</span></p><span class=s>Pehla policy check free · link bio mein</span>"]},
- "02-cant-cut": {"title": "Kya cut nahi ho sakta", "frames": [
-  "Hospital ne <span class=a>medicines</span> pe bhi cut lagaya?",
-  "Ye <span class=a>allowed nahi</span> hai<span class=s>IRDAI rule, 2020</span>",
-  "Proportionate deduction NAHI lag sakta:<p><span class=a>Medicines · Implants · Tests · ICU</span></p>",
-  "Settlement letter mein dikhe?<p>Insurer se <span class=a>likhit mein</span> poochho</p><span class=s>“Kaunsa clause use kiya?”</span>",
-  "Save karo 📌<p>claim ke din <span class=a>kaam aayega</span></p><span class=s>Full guide · link bio mein</span>"]},
- "03-24-hours": {"title": "24 ghante ka rule", "frames": [
-  "Claim valid tha.<p>Phir bhi <span class=a>reject</span>.</p>",
-  "Kyunki <span class=a>ek phone call</span> nahi kiya 📞",
-  "Emergency admission?<p>Insurer ko batao <span class=a>24 ghante</span> mein</p>",
-  "Planned surgery?<p><span class=a>48–72 ghante</span> pehle</p><span class=s>Check your policy's exact deadline</span>",
-  "Ye exclusions mein nahi<p>“<span class=a>Claims Procedure</span>” mein chhupa hai</p>",
-  "Abhi helpline number<p>policy ke saath <span class=a>save karo</span></p><span class=s>Apni deadline check karo · link bio</span>"]},
- "04-late-intimation": {"title": "Late ho gaye toh", "frames": [
-  "24 ghante <span class=a>miss</span> ho gaye?",
-  "Claim <span class=a>khatam nahi</span> hua",
-  "Phir bhi batao<p><span class=a>likhit mein</span>, reason ke saath</p>",
-  "IRDA ne kaha hai:<span class=s>Genuine reason ho toh sirf delay ke liye claim reject mat karo</span>",
-  "Email karo.<p><span class=a>Proof rakho.</span></p><span class=s>Full guide · link bio mein</span>"]},
- "05-ped-disclose": {"title": "Pre-existing disease chhupaya", "frames": [
-  "Sugar ki dawai lete ho…<p>aur form mein likha <span class=a>“No”</span>?</p>",
-  "Badi <span class=a>galti</span> ❌",
-  "Policy se pehle ke <span class=a>36 mahine</span> mein<span class=s>jo bhi bimari diagnose ya treat hui = pre-existing</span>",
-  "Chhupaya toh<p>claim pe <span class=a>non-disclosure</span> ka risk</p>",
-  "Sach batao.<p>Waiting lagega,<br><span class=a>claim safe</span> rahega</p><span class=s>Guide · link bio mein</span>"]},
- "08-co-pay": {"title": "Co-payment", "frames": [
-  "Claim <span class=a>approve</span> hua…<p>phir bhi ₹40,000 apni jeb se?</p>",
-  "Wajah: <span class=a>co‑payment</span>",
-  "Har claim ka <span class=a>fixed %</span> aap bharoge",
-  "20% co‑pay<p>× ₹2,00,000 claim</p><span class=big>= ₹40,000</span>",
-  "<span class=a>Cashless</span> mein bhi lagta hai<span class=s>Senior citizen plans mein common: 10–20%</span>",
-  "Mummy-papa ki policy mein<p>search karo “<span class=a>co-payment</span>”</p><span class=s>Ya upload karo · pehla check free · link bio</span>"]},
- "26-sab-cover": {"title": "Sab cover hai myth", "frames": [
-  "“Mera ₹10 lakh ka cover hai.<p><span class=a>Sab cover hai.</span>”</p>",
-  "Room rent limit?<p>Co‑pay?</p><p>Sub‑limits?</p>",
-  "Bada cover <span class=a>≠</span> full claim",
-  "Ye 3 cheezein milke<p>claim <span class=a>kaat</span> deti hain ✂️</p>",
-  "Apni policy ki “kaat”<p><span class=a>30 second</span> mein dekho</p><span class=s>Pehla check free · link bio</span>"]},
- "29-cashless-myth": {"title": "Cashless matlab zero bill myth", "frames": [
-  "Cashless hai toh<p><span class=a>ek rupaya</span> nahi dena?</p>",
-  "<span class=a>Galat</span> ❌",
-  "Discharge pe phir bhi bharoge:<p><span class=a>Co‑pay · Non‑payables · Room rent cut · Sub‑limits</span></p>",
-  "Cashless = <span class=a>payment ka tareeka</span><span class=s>Full cover ki guarantee nahi</span>",
-  "Save karo 📌<span class=s>Apni policy check karo · link bio</span>"]},
- "33-padhna-waste": {"title": "Policy padhna time waste", "frames": [
-  "40 page ki policy<p><span class=a>kaun padhta hai?</span></p>",
-  "Exactly isiliye<p>claim <span class=a>kat-te</span> hain</p>",
-  "Bas ye <span class=a>5 words</span> dhundho:",
-  "<span class=a>Room rent</span><p><span class=a>Co‑payment</span></p><p><span class=a>Waiting period</span></p><p><span class=a>Sub‑limit</span></p><p><span class=a>Intimation</span></p>",
-  "Ya PDF upload karo<p>ye sab <span class=a>30 second</span> mein</p><span class=s>Pehla check free · phir ₹19 · link bio</span>"]},
- "42-rs19": {"title": "₹19 mein policy samjho", "frames": [
-  "Apni health policy<p>samjho sirf</p><span class=big>₹19</span> mein",
-  "Chai se bhi <span class=a>sasta</span> ☕",
-  "Policy PDF upload karo<p>→ <span class=a>30 second</span></p><p>→ har clause simple bhasha mein</p>",
-  "Pehla analysis <span class=a>FREE</span><p>Phir ₹19</p><p>PDF report ₹9</p>",
-  "Koi subscription nahi.<p><span class=a>Link bio mein.</span></p><span class=s>knowurpolicy.info</span>"]}
+ "01-room-rent": {
+  "title": "Room rent ka trap",
+  "frames": [
+   "₹9,000 extra ka room liya…<p>bill aaya <span class=a>₹37,500</span> extra 😳</p>",
+   "Policy mein <span class=a>room rent limit</span> hoti hai<span class=s>Aksar sum insured ka 1% per day</span>",
+   "₹5 lakh cover<p>= <span class=a>₹5,000/day</span> ka room</p>",
+   "Aapne liya ₹8,000 ka room<span class=s>Insurer dega sirf 5,000 ÷ 8,000</span><span class=big>62.5%</span>",
+   "Sirf room ka nahi…<p><span class=a>Doctor, surgeon, nursing</span> sab pe cut</p><span class=s>Isko kehte hain proportionate deduction</span>",
+   "Admission se pehle<p>apni limit <span class=a>check karo</span></p><span class=s>Pehla policy check free · link bio mein</span>"
+  ]
+ },
+ "02-cant-cut": {
+  "title": "Kya cut nahi ho sakta",
+  "frames": [
+   "Hospital ne <span class=a>medicines</span> pe bhi cut lagaya?",
+   "Ye <span class=a>allowed nahi</span> hai<span class=s>IRDAI rule, 2020</span>",
+   "Proportionate deduction NAHI lag sakta:<p><span class=a>Medicines · Implants · Tests · ICU</span></p>",
+   "Settlement letter mein dikhe?<p>Insurer se <span class=a>likhit mein</span> poochho</p><span class=s>“Kaunsa clause use kiya?”</span>",
+   "Save karo 📌<p>claim ke din <span class=a>kaam aayega</span></p><span class=s>Full guide · link bio mein</span>"
+  ]
+ },
+ "03-24-hours": {
+  "title": "24 ghante ka rule",
+  "frames": [
+   "Claim valid tha.<p>Phir bhi <span class=a>reject</span>.</p>",
+   "Kyunki <span class=a>ek phone call</span> nahi kiya 📞",
+   "Emergency admission?<p>Insurer ko batao <span class=a>24 ghante</span> mein</p>",
+   "Planned surgery?<p><span class=a>48–72 ghante</span> pehle</p><span class=s>Check your policy's exact deadline</span>",
+   "Ye exclusions mein nahi<p>“<span class=a>Claims Procedure</span>” mein chhupa hai</p>",
+   "Abhi helpline number<p>policy ke saath <span class=a>save karo</span></p><span class=s>Apni deadline check karo · link bio</span>"
+  ]
+ },
+ "04-late-intimation": {
+  "title": "Late ho gaye toh",
+  "frames": [
+   "24 ghante <span class=a>miss</span> ho gaye?",
+   "Claim <span class=a>khatam nahi</span> hua",
+   "Phir bhi batao<p><span class=a>likhit mein</span>, reason ke saath</p>",
+   "IRDA ne kaha hai:<span class=s>Genuine reason ho toh sirf delay ke liye claim reject mat karo</span>",
+   "Email karo.<p><span class=a>Proof rakho.</span></p><span class=s>Full guide · link bio mein</span>"
+  ]
+ },
+ "05-ped-disclose": {
+  "title": "Pre-existing disease chhupaya",
+  "frames": [
+   "Sugar ki dawai lete ho…<p>aur form mein likha <span class=a>“No”</span>?</p>",
+   "Badi <span class=a>galti</span> ❌",
+   "Policy se pehle ke <span class=a>36 mahine</span> mein<span class=s>jo bhi bimari diagnose ya treat hui = pre-existing</span>",
+   "Chhupaya toh<p>claim pe <span class=a>non-disclosure</span> ka risk</p>",
+   "Sach batao.<p>Waiting lagega,<br><span class=a>claim safe</span> rahega</p><span class=s>Guide · link bio mein</span>"
+  ]
+ },
+ "08-co-pay": {
+  "title": "Co-payment",
+  "frames": [
+   "Claim <span class=a>approve</span> hua…<p>phir bhi ₹40,000 apni jeb se?</p>",
+   "Wajah: <span class=a>co‑payment</span>",
+   "Har claim ka <span class=a>fixed %</span> aap bharoge",
+   "20% co‑pay<p>× ₹2,00,000 claim</p><span class=big>= ₹40,000</span>",
+   "<span class=a>Cashless</span> mein bhi lagta hai<span class=s>Senior citizen plans mein common: 10–20%</span>",
+   "Mummy-papa ki policy mein<p>search karo “<span class=a>co-payment</span>”</p><span class=s>Ya upload karo · pehla check free · link bio</span>"
+  ]
+ },
+ "26-sab-cover": {
+  "title": "Sab cover hai myth",
+  "frames": [
+   "“Mera ₹10 lakh ka cover hai.<p><span class=a>Sab cover hai.</span>”</p>",
+   "Room rent limit?<p>Co‑pay?</p><p>Sub‑limits?</p>",
+   "Bada cover <span class=a>≠</span> full claim",
+   "Ye 3 cheezein milke<p>claim <span class=a>kaat</span> deti hain ✂️</p>",
+   "Apni policy ki “kaat”<p><span class=a>30 second</span> mein dekho</p><span class=s>Pehla check free · link bio</span>"
+  ]
+ },
+ "29-cashless-myth": {
+  "title": "Cashless matlab zero bill myth",
+  "frames": [
+   "Cashless hai toh<p><span class=a>ek rupaya</span> nahi dena?</p>",
+   "<span class=a>Galat</span> ❌",
+   "Discharge pe phir bhi bharoge:<p><span class=a>Co‑pay · Non‑payables · Room rent cut · Sub‑limits</span></p>",
+   "Cashless = <span class=a>payment ka tareeka</span><span class=s>Full cover ki guarantee nahi</span>",
+   "Save karo 📌<span class=s>Apni policy check karo · link bio</span>"
+  ]
+ },
+ "33-padhna-waste": {
+  "title": "Policy padhna time waste",
+  "frames": [
+   "40 page ki policy<p><span class=a>kaun padhta hai?</span></p>",
+   "Exactly isiliye<p>claim <span class=a>kat-te</span> hain</p>",
+   "Bas ye <span class=a>5 words</span> dhundho:",
+   "<span class=a>Room rent</span><p><span class=a>Co‑payment</span></p><p><span class=a>Waiting period</span></p><p><span class=a>Sub‑limit</span></p><p><span class=a>Intimation</span></p>",
+   "Ya PDF upload karo<p>ye sab <span class=a>30 second</span> mein</p><span class=s>Pehla check free · phir ₹19 · link bio</span>"
+  ]
+ },
+ "42-rs19": {
+  "title": "₹19 mein policy samjho",
+  "frames": [
+   "Apni health policy<p>samjho sirf</p><span class=big>₹19</span> mein",
+   "Chai se bhi <span class=a>sasta</span> ☕",
+   "Policy PDF upload karo<p>→ <span class=a>30 second</span></p><p>→ har clause simple bhasha mein</p>",
+   "Pehla analysis <span class=a>FREE</span><p>Phir ₹19</p><p>PDF report ₹9</p>",
+   "Koi subscription nahi.<p><span class=a>Link bio mein.</span></p><span class=s>knowurpolicy.info</span>"
+  ]
+ },
+ "06-ped-waiting": {
+  "title": "PED waiting period",
+  "frames": [
+   "BP hai? Policy <span class=a>aaj</span> li…<p>cover kab se?</p>",
+   "Pre-existing disease pe <span class=a>waiting period</span> lagta hai",
+   "IRDAI rule: maximum<span class=big>36 mahine</span>",
+   "Kai plans <span class=a>kam waiting</span> dete hain<span class=s>thoda zyada premium pe</span>",
+   "Apni policy ka waiting period check karo<span class=s>Link bio mein</span>"
+  ]
+ },
+ "07-moratorium": {
+  "title": "60 mahine ka moratorium",
+  "frames": [
+   "5 saal policy chalao…<p>phir insurer ye <span class=a>bahana</span> nahi bana sakta</p>",
+   "<span class=big>60 mahine</span>lagataar cover = <span class=a>moratorium</span>",
+   "Uske baad non-disclosure pe claim <span class=a>contest nahi</span> ho sakta<span class=s>Fraud ho toh alag baat</span>",
+   "Isliye policy <span class=a>break mat</span> hone do",
+   "Renewal date <span class=a>reminder</span> pe daalo<span class=s>Follow karo, roz ek clause</span>"
+  ]
+ },
+ "09-copay-vs-deductible": {
+  "title": "Co-pay vs deductible",
+  "frames": [
+   "Co-pay aur deductible <span class=a>same nahi</span> hain",
+   "<span class=a>Deductible</span> = fixed amount<span class=s>Pehle aap bharo, phir insurer</span>",
+   "<span class=a>Co-pay</span> = har claim ka %<span class=s>Bill bada, toh aapka hissa bhi bada</span>",
+   "Bade claim mein co-pay <span class=a>zyada mehenga</span> pad sakta hai",
+   "Save karo 📌<span class=s>Guide · link bio mein</span>"
+  ]
+ },
+ "10-plan-variant": {
+  "title": "Plan variant",
+  "frames": [
+   "Same company. Same naam.<p><span class=a>Cover alag.</span></p>",
+   "Ek product ke <span class=a>variants</span> hote hain",
+   "Optima Secure: room <span class=a>at actuals</span><p>Optima Lite: <span class=a>1%</span> of base SI per day</p>",
+   "Naam nahi —<p>schedule pe <span class=a>plan variant</span> dekho</p>",
+   "Apna variant check karo<span class=s>Link bio mein</span>"
+  ]
+ },
+ "11-initial-waiting": {
+  "title": "30 din ka initial waiting",
+  "frames": [
+   "Aaj policy li, kal bukhar se admit…<p>claim? <span class=a>Nahi.</span></p>",
+   "Pehle<span class=big>30 din</span><span class=s>initial waiting period</span>",
+   "Sirf <span class=a>accident</span> cover hota hai",
+   "Policy tab lo jab <span class=a>healthy</span> ho<span class=s>emergency ke baad nahi</span>",
+   "Follow karo<span class=s>Roz ek clause · knowurpolicy.info</span>"
+  ]
+ },
+ "12-specific-waiting": {
+  "title": "Specific disease waiting",
+  "frames": [
+   "Pathri. Cataract. Hernia.<p>Pehle saal <span class=a>claim nahi</span></p>",
+   "Kuch bimariyon pe <span class=a>alag waiting</span> hota hai<span class=s>aksar 2 saal ya zyada</span>",
+   "List milegi:<p><span class=a>“Specific waiting period”</span></p>",
+   "Surgery plan kar rahe ho?<p>Pehle <span class=a>ye list</span> dekho</p>",
+   "Free check<span class=s>Link bio mein</span>"
+  ]
+ },
+ "13-sub-limits": {
+  "title": "Disease-wise sub-limits",
+  "frames": [
+   "₹10 lakh ka cover…<p>cataract pe <span class=a>sirf ₹40,000?</span></p><span class=s>(illustrative)</span>",
+   "Bimari ke hisaab se <span class=a>sub-limit</span> hoti hai",
+   "Cataract, knee replacement jaisi surgery pe <span class=a>cap</span>",
+   "Bada sum insured <span class=a>≠</span> har surgery cover",
+   "Policy mein <span class=a>“sub-limit”</span> search karo<span class=s>Link bio mein</span>"
+  ]
+ },
+ "14-non-payables": {
+  "title": "Non-payable items",
+  "frames": [
+   "Gloves. Mask. Cotton.<p>Inka paisa <span class=a>insurer nahi deta</span></p>",
+   "IRDAI ki <span class=a>non-payable items</span> list hai",
+   "Ye bill mein judte hain —<p><span class=a>aap bharte ho</span></p>",
+   "Kuch plans <span class=a>consumables cover</span> add-on dete hain",
+   "Save karo 📌<span class=s>Renewal pe kaam aayega</span>"
+  ]
+ },
+ "15-cashless-1hr": {
+  "title": "Cashless 1 hour rule",
+  "frames": [
+   "Cashless approval ke liye <span class=a>ghanto wait?</span>",
+   "IRDAI master circular, 2024:",
+   "Cashless decision:<span class=big>1 ghanta</span>",
+   "Discharge authorisation:<p><span class=a>3 ghante</span> ke andar</p>",
+   "Zyada delay? <span class=a>Grievance</span> pe likho<span class=s>Family group mein share karo</span>"
+  ]
+ },
+ "16-network": {
+  "title": "Network vs non-network",
+  "frames": [
+   "Cashless sirf <span class=a>network hospital</span> mein",
+   "Non-network = pehle <span class=a>aap pay</span> karo<span class=s>phir reimbursement claim</span>",
+   "Kuch plans non-network pe <span class=a>co-pay</span> bhi lagate hain",
+   "Apne shehar ke <span class=a>3 network hospitals</span> abhi note karo",
+   "Insurer app mein list check karo<span class=s>Follow for more</span>"
+  ]
+ },
+ "17-restore": {
+  "title": "Restore benefit",
+  "frames": [
+   "Sum insured saal ke beech <span class=a>khatam?</span>",
+   "Restore benefit <span class=a>wapas bhar</span> deta hai",
+   "Par kai plans mein <span class=a>usi bimari</span> pe nahi",
+   "Wording padho:<p><span class=a>“same illness”</span> likha hai?</p>",
+   "Policy upload karo, free check<span class=s>Link bio mein</span>"
+  ]
+ },
+ "18-day-care": {
+  "title": "Day care treatment",
+  "frames": [
+   "24 ghante admit nahi hue toh claim nahi?<p><span class=a>Galat.</span></p>",
+   "<span class=a>Day care</span> treatments mein 24 hr stay zaroori nahi",
+   "Cataract · Dialysis · Chemotherapy",
+   "Policy mein <span class=a>day care list</span> check karo",
+   "Follow karo<span class=s>Roz ek clause</span>"
+  ]
+ },
+ "19-reasonable": {
+  "title": "Reasonable & customary",
+  "frames": [
+   "Bill ₹2 lakh.<p>Insurer: “reasonable” <span class=a>₹1.6 lakh</span></p><span class=s>(illustrative)</span>",
+   "<span class=a>Reasonable & customary</span> = area ka normal rate",
+   "Bada hospital = <span class=a>gap ka risk</span>",
+   "Settlement letter mein dikhe?<p><span class=a>Breakdown</span> maango</p>",
+   "Guide<span class=s>Link bio mein</span>"
+  ]
+ },
+ "20-portability": {
+  "title": "Portability",
+  "frames": [
+   "Policy se khush nahi?<p><span class=a>Waiting khoye bina</span> badlo</p>",
+   "<span class=a>Portability</span> = insurer badlo",
+   "Complete hua waiting period ka <span class=a>credit</span> saath le jao",
+   "Renewal se <span class=a>kaafi pehle</span> apply karo<span class=s>last week mein nahi</span>",
+   "Save karo 📌<span class=s>knowurpolicy.info</span>"
+  ]
+ },
+ "21-renewal-break": {
+  "title": "Renewal break",
+  "frames": [
+   "Renewal late…<p><span class=a>waiting credit gaya?</span></p>",
+   "Policy break = <span class=a>continuity</span> toot sakti hai",
+   "PED waiting aur moratorium <span class=a>reset</span> ho sakte hain",
+   "Grace period pe bharosa mat karo —<p><span class=a>auto-debit</span> lagao</p>",
+   "Abhi renewal reminder lagao<span class=s>Follow karo</span>"
+  ]
+ },
+ "22-corporate-cover": {
+  "title": "Corporate cover trap",
+  "frames": [
+   "Company ka insurance hai…<p>job chhodi <span class=a>toh?</span></p>",
+   "Company policy <span class=a>job ke saath</span> khatam",
+   "Job switch, layoff, retirement —<p><span class=a>bina cover</span> ho sakte ho</p>",
+   "Tab age zyada, bimari <span class=a>pre-existing</span>",
+   "Ek chhoti <span class=a>personal policy</span> saath rakho<span class=s>Link bio mein</span>"
+  ]
+ },
+ "23-super-topup": {
+  "title": "Super top-up",
+  "frames": [
+   "₹5 lakh se ₹25 lakh cover —<p><span class=a>kam premium</span> mein?</p>",
+   "<span class=a>Super top-up</span> deductible ke baad chalu hota hai",
+   "Base policy + super top-up = <span class=a>bada cover</span>",
+   "<span class=a>Deductible</span> aur <span class=a>sub-limits</span> zaroor padho",
+   "Follow karo<span class=s>Roz ek clause</span>"
+  ]
+ },
+ "24-80d": {
+  "title": "Section 80D",
+  "frames": [
+   "Health premium pe <span class=a>tax</span> bacha rahe ho?",
+   "80D (old regime):<p>Self + family <span class=a>₹25,000</span></p>",
+   "Parents: <span class=a>₹25,000</span><p>Senior citizen parents: <span class=a>₹50,000</span></p>",
+   "<span class=a>New regime</span> mein ye nahi milta",
+   "Share karo us dost ko<span class=s>jo March mein yaad karta hai</span>"
+  ]
+ },
+ "25-grievance": {
+  "title": "Grievance ladder",
+  "frames": [
+   "Claim reject?<p><span class=a>Yahan complain</span> karo</p>",
+   "1. Insurer se rejection <span class=a>likhit mein</span>, clause ke saath",
+   "2. <span class=a>Grievance officer</span><p>3. <span class=a>Bima Bharosa</span> portal</p>",
+   "4. <span class=a>Insurance Ombudsman</span><span class=s>Har step ka proof rakho</span>",
+   "Save karo 📌<span class=s>Kisi ke kaam aayega</span>"
+  ]
+ },
+ "27-agent-ne-bola": {
+  "title": "Agent ne bola tha",
+  "frames": [
+   "“Agent ne bola tha <span class=a>sab cover hai</span>”",
+   "Claim ke time <span class=a>ye kaam nahi</span> aata",
+   "Claim <span class=a>policy wording</span> se settle hota hai",
+   "PDF mein jo likha hai —<p><span class=a>wahi final</span></p>",
+   "30 second mein samjho<span class=s>Link bio mein</span>"
+  ]
+ },
+ "28-young": {
+  "title": "Young hoon, abhi nahi",
+  "frames": [
+   "25 saal, fit ho —<p>insurance <span class=a>baad mein?</span></p>",
+   "Kam age = <span class=a>kam premium</span>",
+   "Waiting periods <span class=a>jaldi khatam</span>",
+   "Bimari ke baad loge toh wo <span class=a>pre-existing</span> ban jaati hai",
+   "Follow karo<span class=s>Roz ek clause</span>"
+  ]
+ },
+ "30-claim-premium": {
+  "title": "Claim karunga toh premium badhega",
+  "frames": [
+   "Chhota claim mat karo,<p><span class=a>premium badhega?</span></p>",
+   "Premium mostly <span class=a>age</span> aur rate revision se badhta hai",
+   "Par <span class=a>no-claim bonus</span> kho sakte ho",
+   "Apni policy ka <span class=a>NCB clause</span> padho, hisaab lagao",
+   "NCB clause check karo<span class=s>Link bio mein</span>"
+  ]
+ },
+ "31-chhupa-lunga": {
+  "title": "PED chhupa lunga",
+  "frames": [
+   "“BP batayega toh premium badhega,<p><span class=a>chhupa le</span>”</p>",
+   "Aur claim <span class=a>reject</span> hua toh?",
+   "Non-disclosure pe reject ho sakta hai<span class=s>60 mahine ke moratorium se pehle</span>",
+   "Sach batao.<p><span class=a>Waiting accept</span> karo.</p>",
+   "Guide<span class=s>Link bio mein</span>"
+  ]
+ },
+ "32-sasti-policy": {
+  "title": "Sasti policy best?",
+  "frames": [
+   "Sasti policy li…<p>claim pe <span class=a>₹50,000 kat gaya</span></p><span class=s>(illustrative)</span>",
+   "Sasta premium aksar kyun?",
+   "<span class=a>Room rent cap</span> · <span class=a>Co-pay</span> · <span class=a>Sub-limits</span>",
+   "Premium nahi —<p><span class=a>clauses</span> compare karo</p>",
+   "Dono policies upload karo<span class=s>Link bio mein</span>"
+  ]
+ },
+ "34-hospital-desk": {
+  "title": "Hospital desk",
+  "frames": [
+   "“Single room ₹8,000.<p>Twin sharing ₹4,500.”</p>",
+   "Ruko — <span class=a>pehle policy</span> dekho",
+   "Room rent limit:<span class=big>₹5,000</span>",
+   "Twin sharing liya.<p><span class=a>₹37,500 bache</span></p><span class=s>(illustrative)</span>",
+   "Apni limit <span class=a>phone mein</span> likh lo<span class=s>Follow karo</span>"
+  ]
+ },
+ "35-midnight": {
+  "title": "Midnight emergency",
+  "frames": [
+   "2 AM. Papa admit.<p>“Insurance wala <span class=a>kal subah</span> call karunga.”</p>",
+   "<span class=a>Ye galti mat karo</span>",
+   "Deadline chal raha hai:<span class=big>24 ghante</span>",
+   "Helpline ya app se <span class=a>abhi intimate</span> karo",
+   "Helpline number abhi save karo<span class=s>Follow karo</span>"
+  ]
+ },
+ "38-shaadi": {
+  "title": "Shaadi ke baad",
+  "frames": [
+   "Shaadi ke baad pehla kaam:<p><span class=a>spouse add</span> karo</p>",
+   "Kai policies mein <span class=a>renewal pe</span> spouse add hota hai",
+   "<span class=a>Maternity cover</span> aksar lambi waiting ke saath",
+   "Family plan kar rahe ho?<p><span class=a>Pehle check</span> karo</p>",
+   "Tag karo nayi shaadi wale dost ko<span class=s>Follow karo</span>"
+  ]
+ },
+ "39-job-switch": {
+  "title": "Job switch",
+  "frames": [
+   "Naya job.<p>Beech mein <span class=a>2 hafte gap</span>.</p>",
+   "Insurance?",
+   "Gap mein <span class=a>koi company cover nahi</span>",
+   "Personal policy ho toh <span class=a>tension nahi</span>",
+   "Follow karo<span class=s>Roz ek clause</span>"
+  ]
+ },
+ "40-rejection-reasons": {
+  "title": "Rejection ke 3 shabd",
+  "frames": [
+   "Reject letter mein ye <span class=a>3 shabd</span> dhundho",
+   "1. <span class=a>Non-disclosure</span><span class=s>Bimari form mein nahi batayi</span>",
+   "2. <span class=a>Waiting period</span><span class=s>Cover abhi shuru nahi hua</span>",
+   "3. <span class=a>Not medically necessary</span><span class=s>Doctor ka note maango</span>",
+   "Clause maango → Grievance → Ombudsman<span class=s>Save karo 📌</span>"
+  ]
+ }
 }

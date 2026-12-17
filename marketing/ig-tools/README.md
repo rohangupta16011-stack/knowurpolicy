@@ -25,3 +25,6 @@ Static fallback (no Node): `python3 -I make_faceless.py faceless.json "<out dir>
 
 Both export silent video: add trending audio in the Instagram app, then share to Facebook.
 Text is kept inside Instagram's safe area (clear of the top bar, caption and buttons).
+
+## v2 carousels (visual, plain-language)
+`python3 -I render_v2.py posts_v2.json "<out dir>" "<tmp>" [post ...]`. Slide types: cover, stat, bill, list, compare, doc, time, steps, cta; any slide can add `"term": [word, meaning]` for a jargon explainer. Output used: Desktop "IG Posts/v2/<post>/slideN.jpg".

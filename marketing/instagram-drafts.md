@@ -11,9 +11,21 @@
 | 2026-12-18 19:00 | Carousel v2 (6) | Co-payment ₹40,000 | Scheduled |
 | 2026-12-19 19:00 | Carousel v2 (6) | Pre-existing disease (repost, v2) | Scheduled |
 | 2026-12-20 13:00 | Carousel v2 (5) | Optima variants (repost, v2) | Scheduled |
-| 2026-12-20 19:00 | Reel (≈20s) | Co-payment (slides as video) | Ready (IG Posts/reel-co-payment.mp4) |
+| 2026-12-20 19:00 | Reel (≈20s) | Co-payment (slides as video) | Skipped (Optima carousel that day; 08-co-pay Reel on Jan 3) |
 | 2026-12-22 19:00 | Carousel v2 (6) | Room rent (repost, v2) | Scheduled |
 | 2026-12-24 19:00 | Carousel v2 (7) | Claim intimation (repost, v2) | Scheduled |
+| 2026-12-25 19:00 | Reel (faceless) | 26-sab-cover | Scheduled |
+| 2026-12-26 19:00 | Reel (faceless) | 29-cashless-myth | Scheduled |
+| 2026-12-27 19:00 | Reel (faceless) | 02-cant-cut | Scheduled |
+| 2026-12-28 19:00 | Reel (faceless) | 33-padhna-waste | Scheduled |
+| 2026-12-29 19:00 | Reel (faceless) | 03-24-hours | Scheduled |
+| 2026-12-30 19:00 | Reel (faceless) | 05-ped-disclose | Scheduled |
+| 2026-12-31 19:00 | Reel (faceless) | 04-late-intimation | Scheduled |
+| 2027-01-01 19:00 | Reel (faceless) | 42-rs19 | Scheduled |
+| 2027-01-02 19:00 | Reel (faceless) | 01-room-rent | Scheduled |
+| 2027-01-03 19:00 | Reel (faceless) | 08-co-pay | Scheduled |
+
+Cadence (agreed 2026-12-17): 1 feed post/day at 19:00 + 3 Stories + 1 manual comment block. Not 5 feed posts/day. IG web scheduling only reaches ~29 days ahead. Next unscheduled faceless Reels: 06,07,09-25,27,28,30-32,34,35,38-40 in IG Posts/faceless.
 
 Profile name set to "KnowUrPolicy | Health Insurance" on 2026-12-09 (name changes: max 2 per 14 days).
 Facebook Page "Knowurpolicy" (profile.php?id=61593974492911): 2026-12-13 invited all 870 FB friends; new bio + cover (IG Posts/fb-cover.jpg); cross-posted room-rent carousel + Reel. Replace "link in bio" with the guide URL on FB.

@@ -13,7 +13,7 @@ export default function TermsPage() {
   return (
     <LegalPageLayout
       title="Terms of Service"
-      lastUpdated="May 24, 2026"
+      lastUpdated="December 22, 2026"
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Terms of Service", path: "/terms" },
@@ -126,12 +126,12 @@ export default function TermsPage() {
           per email address).
         </li>
         <li>
-          <strong>Additional analyses</strong> — ₹19 (India), $2.99 (United
+          <strong>Additional analyses</strong> — ₹49 (India), $2.99 (United
           States, European Union, United Kingdom), or $1.49 (rest of world)
           per document.
         </li>
         <li>
-          <strong>Downloadable PDF of an analysis</strong> — ₹9 (India),
+          <strong>Downloadable PDF of an analysis</strong> — ₹29 (India),
           $1.49 (United States, European Union, United Kingdom), or $1.00
           (rest of world) per download.
         </li>

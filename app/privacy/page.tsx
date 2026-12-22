@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return (
     <LegalPageLayout
       title="Privacy Policy"
-      lastUpdated="May 24, 2026"
+      lastUpdated="December 22, 2026"
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Privacy Policy", path: "/privacy" },
@@ -117,6 +117,13 @@ export default function PrivacyPage() {
           Analytics 4 with IP anonymisation enabled. Used to understand which
           pages are working. No personally identifiable information.
         </li>
+        <li>
+          <strong>Advertising measurement</strong> — the Meta Pixel records
+          which pages you visit on our site and whether you start an analysis
+          or make a payment (event type and amount only). We use it to measure
+          and improve our ads on Facebook and Instagram. We never send Meta
+          your email, your policy document or its contents.
+        </li>
       </Ul>
 
       <H2>4. What we never do</H2>
@@ -175,11 +182,14 @@ export default function PrivacyPage() {
 
       <H2>6. Cookies and tracking</H2>
       <P>
-        We use a single first-party analytics cookie (Google Analytics 4) with
-        IP anonymisation enabled, and authentication cookies set by Supabase
-        when you sign in with Google. We do not use advertising cookies or
-        third-party trackers. We do not sell your information for advertising
-        purposes.
+        We use a first-party analytics cookie (Google Analytics 4) with IP
+        anonymisation enabled, authentication cookies set by Supabase when you
+        sign in with Google, a first-party cookie that remembers how you first
+        found us (for example, an ad or a search), and the Meta Pixel, which
+        sets cookies used to measure our Facebook and Instagram ads. You can
+        block these with your browser settings or an ad blocker, and manage
+        Meta ad preferences in your Facebook or Instagram settings. We do not
+        sell your information for advertising purposes.
       </P>
 
       <H2>7. Data retention</H2>
@@ -243,12 +253,17 @@ export default function PrivacyPage() {
           <strong>Google Analytics 4</strong> (analytics) — anonymised page
           views.
         </li>
+        <li>
+          <strong>Meta Platforms</strong> (advertising measurement) — page
+          views and conversion events from the Meta Pixel, as described in
+          section 3. No email or document content.
+        </li>
       </Ul>
 
       <H2>9. International transfers</H2>
       <P>
         KnowUrPolicy is operated from India. Our infrastructure providers
-        (Vercel, Supabase, Anthropic, LlamaParse, Google) may process data in
+        (Vercel, Supabase, Anthropic, LlamaParse, Google, Meta) may process data in
         the United States, the European Union, or other regions. For EU/UK
         users, we rely on standard contractual clauses and the EU-US Data
         Privacy Framework for these transfers. Because documents are not

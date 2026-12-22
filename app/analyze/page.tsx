@@ -28,6 +28,7 @@ import SignInPrompt from "@/components/SignInPrompt";
 import { isSupabaseBrowserConfigured, supabaseBrowser } from "@/lib/supabase";
 import type { PricingTier } from "@/lib/pricing";
 import type { AnalysisResult, ClauseItem } from "@/lib/types";
+import { trackPixel } from "@/lib/meta-pixel";
 
 type AuthState =
   | { kind: "loading" }
@@ -238,6 +239,7 @@ function AnalyzePageInner() {
         setStage({ kind: "error", message: msg });
         return;
       }
+      trackPixel("Lead", { content_name: data.creditType === "free" ? "free_analysis" : "paid_analysis" });
       setStage({
         kind: "done",
         analysis: data.analysis,

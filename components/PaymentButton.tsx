@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { Check, CreditCard, Loader } from "lucide-react";
+import { trackPixel } from "@/lib/meta-pixel";
 
 declare global {
   interface Window {
@@ -158,6 +159,11 @@ export default function PaymentButton({
               return;
             }
             setState("success");
+            trackPixel("Purchase", {
+              value: orderData.amount / 100,
+              currency: orderData.currency,
+              content_name: product,
+            });
             onSuccess?.(verifyData);
           } catch {
             setError("Payment received but verification failed. Contact support if your credit doesn't appear.");

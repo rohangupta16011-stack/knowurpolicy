@@ -25,6 +25,8 @@ import Nav from "@/components/Nav";
 import PaymentButton from "@/components/PaymentButton";
 import QAPanel from "@/components/QAPanel";
 import SignInPrompt from "@/components/SignInPrompt";
+import { useInAppBrowser } from "@/components/OpenInBrowser";
+import { stashPendingFile, takePendingFile } from "@/lib/pending-file";
 import { isSupabaseBrowserConfigured, supabaseBrowser } from "@/lib/supabase";
 import type { PricingTier } from "@/lib/pricing";
 import type { AnalysisResult, ClauseItem } from "@/lib/types";
@@ -112,6 +114,21 @@ function AnalyzePageInner() {
   const [auth, setAuth] = useState<AuthState>(
     supabaseConfigured ? { kind: "loading" } : { kind: "skipped" },
   );
+  const inApp = useInAppBrowser();
+
+  // A visitor who picked a PDF before signing in gets it back after the
+  // Google redirect (stashed in IndexedDB by the sign-in prompt).
+  useEffect(() => {
+    if (auth.kind !== "signed_in") return;
+    let cancelled = false;
+    takePendingFile().then((file) => {
+      if (file && !cancelled) pickFile(file);
+    });
+    return () => {
+      cancelled = true;
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [auth.kind]);
 
   // Watch Supabase auth state. When signed in, mirror the Google profile
   // email into the page state so the rest of the flow (analysis, payment,
@@ -171,11 +188,17 @@ function AnalyzePageInner() {
     const mime = (file.type || "").toLowerCase();
     const looksLikePdf = filename.endsWith(".pdf") || mime.includes("pdf");
     if (!looksLikePdf) {
-      setStage({ kind: "error", message: "Only PDF files are supported right now." });
+      setStage({
+        kind: "error",
+        message: "Only PDF files are supported right now.",
+      });
       return;
     }
     if (file.size > MAX_BYTES) {
-      setStage({ kind: "error", message: "File is too large. Please upload a PDF under 10MB." });
+      setStage({
+        kind: "error",
+        message: "File is too large. Please upload a PDF under 10MB.",
+      });
       return;
     }
     setStage({ kind: "selected", file });
@@ -235,11 +258,17 @@ function AnalyzePageInner() {
       }
 
       if (!res.ok || "error" in data) {
-        const msg = "error" in data ? data.message : "Something went wrong. Please try again.";
+        const msg =
+          "error" in data
+            ? data.message
+            : "Something went wrong. Please try again.";
         setStage({ kind: "error", message: msg });
         return;
       }
-      trackPixel("Lead", { content_name: data.creditType === "free" ? "free_analysis" : "paid_analysis" });
+      trackPixel("Lead", {
+        content_name:
+          data.creditType === "free" ? "free_analysis" : "paid_analysis",
+      });
       setStage({
         kind: "done",
         analysis: data.analysis,
@@ -250,7 +279,10 @@ function AnalyzePageInner() {
         downloadToken: data.downloadToken,
       });
     } catch {
-      setStage({ kind: "error", message: "Something went wrong. Please try again." });
+      setStage({
+        kind: "error",
+        message: "Something went wrong. Please try again.",
+      });
     } finally {
       window.clearInterval(interval);
     }
@@ -276,7 +308,7 @@ function AnalyzePageInner() {
     );
   }
 
-  if (auth.kind === "signed_out") {
+  if (auth.kind === "signed_out" && inApp?.inApp) {
     return (
       <>
         <Nav />
@@ -314,6 +346,7 @@ function AnalyzePageInner() {
   }
 
   const signedIn = auth.kind === "signed_in";
+  const signedOut = auth.kind === "signed_out";
 
   return (
     <>
@@ -337,12 +370,28 @@ function AnalyzePageInner() {
 
         <StepIndicator current={currentStep} />
 
-        {stage.kind === "idle" || stage.kind === "selected" || stage.kind === "error" ? (
+        {signedOut && authError && (
+          <div
+            role="alert"
+            className="mb-5 flex items-start gap-2.5 rounded-md border border-flag-r-text/30 bg-flag-r-bg px-3.5 py-3 text-sm text-flag-r-text"
+          >
+            <TriangleAlert className="mt-0.5 h-4 w-4 flex-none" />
+            <span>
+              Sign-in didn&apos;t go through ({humanizeAuthError(authError)}).
+              Please try again.
+            </span>
+          </div>
+        )}
+
+        {stage.kind === "idle" ||
+        stage.kind === "selected" ||
+        stage.kind === "error" ? (
           <UploadView
             stage={stage}
             email={email}
             emailValid={emailValid}
-            emailLocked={signedIn}
+            emailLocked={signedIn || signedOut}
+            signedOut={signedOut}
             onEmailChange={setEmail}
             onPick={pickFile}
             onAnalyse={analyse}
@@ -350,7 +399,9 @@ function AnalyzePageInner() {
           />
         ) : null}
 
-        {stage.kind === "processing" && <ProcessingView stageIndex={stage.stageIndex} />}
+        {stage.kind === "processing" && (
+          <ProcessingView stageIndex={stage.stageIndex} />
+        )}
 
         {stage.kind === "payment_required" && (
           <PaymentRequiredView
@@ -403,7 +454,10 @@ function StepIndicator({ current }: { current: 1 | 2 | 3 }) {
     { n: 3, label: "Understand" },
   ];
   return (
-    <ol className="mb-8 flex items-center justify-center gap-2 sm:gap-3" aria-label="Progress">
+    <ol
+      className="mb-8 flex items-center justify-center gap-2 sm:gap-3"
+      aria-label="Progress"
+    >
       {steps.map((step, i) => {
         // Step 3 is the terminal step — once we're on it, the analysis is done.
         // Treat it as completed (✓) so the stepper doesn't read as "still loading".
@@ -450,6 +504,7 @@ function UploadView({
   email,
   emailValid,
   emailLocked,
+  signedOut,
   onEmailChange,
   onPick,
   onAnalyse,
@@ -461,6 +516,9 @@ function UploadView({
   /** True when the email is sourced from the auth session (Google profile)
    *  and the user shouldn't be editing it. Hides the email input. */
   emailLocked: boolean;
+  /** Signed-out visitors can pick a file first; the analyse button is
+   *  replaced by Google sign-in, and the file survives the redirect. */
+  signedOut: boolean;
   onEmailChange: (v: string) => void;
   onPick: (f: File | null) => void;
   onAnalyse: () => void;
@@ -576,7 +634,9 @@ function UploadView({
             PDF
           </span>
           <div className="min-w-0 flex-1 text-sm">
-            <div className="truncate font-semibold text-navy">{selected.name}</div>
+            <div className="truncate font-semibold text-navy">
+              {selected.name}
+            </div>
             <div className="text-xs text-navy-mid">
               {(selected.size / 1024 / 1024).toFixed(2)} MB · Ready
             </div>
@@ -611,25 +671,43 @@ function UploadView({
         </div>
       </div>
 
-      <div className="mt-6 space-y-2">
-        <button
-          type="button"
-          disabled={!canSubmit}
-          onClick={() => onAnalyse()}
-          className="btn-primary w-full text-base"
-        >
-          {!emailValid && !selected
-            ? "Enter email and select a file"
-            : !emailValid
-              ? "Enter your email to continue"
-              : !selected
-                ? "Select a file to continue"
-                : "Analyse this document →"}
-        </button>
-        {canSubmit && (
-          <p className="text-center text-xs text-navy-mid">Takes ~30 seconds</p>
-        )}
-      </div>
+      {signedOut ? (
+        <div className="mt-6">
+          <SignInPrompt
+            redirectNext="/analyze"
+            heading={
+              selected
+                ? "Sign in with Google to analyse it free"
+                : "Your first analysis is free. Sign in with Google to start"
+            }
+            onBeforeRedirect={async () => {
+              if (selected) await stashPendingFile(selected);
+            }}
+          />
+        </div>
+      ) : (
+        <div className="mt-6 space-y-2">
+          <button
+            type="button"
+            disabled={!canSubmit}
+            onClick={() => onAnalyse()}
+            className="btn-primary w-full text-base"
+          >
+            {!emailValid && !selected
+              ? "Enter email and select a file"
+              : !emailValid
+                ? "Enter your email to continue"
+                : !selected
+                  ? "Select a file to continue"
+                  : "Analyse this document →"}
+          </button>
+          {canSubmit && (
+            <p className="text-center text-xs text-navy-mid">
+              Takes ~30 seconds
+            </p>
+          )}
+        </div>
+      )}
     </section>
   );
 }
@@ -899,9 +977,13 @@ function ComplexityCard({
   })();
 
   return (
-    <div className={`flex items-center gap-5 rounded-lg border ${palette.border} bg-white p-5`}>
+    <div
+      className={`flex items-center gap-5 rounded-lg border ${palette.border} bg-white p-5`}
+    >
       <div className="flex-none text-center">
-        <div className={`font-display text-5xl font-bold leading-none ${palette.accent}`}>
+        <div
+          className={`font-display text-5xl font-bold leading-none ${palette.accent}`}
+        >
           {score.score}
         </div>
         <div className="mt-1 text-[10px] font-medium uppercase tracking-wide text-navy-mid">
@@ -912,7 +994,9 @@ function ComplexityCard({
         <div className="text-xs font-semibold uppercase tracking-[0.08em] text-amber">
           Complexity
         </div>
-        <div className={`mt-1 inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${palette.chip}`}>
+        <div
+          className={`mt-1 inline-flex rounded-full px-2.5 py-0.5 text-xs font-semibold ${palette.chip}`}
+        >
           {score.label}
         </div>
         <p className="mt-2 text-sm leading-relaxed text-navy">{score.note}</p>
@@ -1089,8 +1173,7 @@ function DownloadCard({
     } catch (e) {
       setState({
         kind: "error",
-        message:
-          e instanceof Error ? e.message : "Couldn't generate the PDF.",
+        message: e instanceof Error ? e.message : "Couldn't generate the PDF.",
       });
     }
   }
@@ -1099,7 +1182,10 @@ function DownloadCard({
 
   return (
     // id is the scroll target of the "+N more" rows in preview sections.
-    <div id="download-card" className="mt-5 scroll-mt-24 rounded-lg border border-ink-12 bg-white p-4">
+    <div
+      id="download-card"
+      className="mt-5 scroll-mt-24 rounded-lg border border-ink-12 bg-white p-4"
+    >
       <div className="flex items-center gap-2">
         <span className="grid h-8 w-8 flex-none place-items-center rounded-md bg-amber-soft text-amber">
           <Download className="h-4 w-4" />
@@ -1250,12 +1336,16 @@ function AccordionSection({
   const inPreviewMode = typeof previewCount === "number";
   const initiallyOpen = inPreviewMode || forceOpen || isDesktop;
   const visibleItems = inPreviewMode ? items.slice(0, previewCount) : items;
-  const hiddenCount = inPreviewMode ? Math.max(0, items.length - previewCount) : 0;
+  const hiddenCount = inPreviewMode
+    ? Math.max(0, items.length - previewCount)
+    : 0;
 
   if (items.length === 0) {
     return (
       <div className="overflow-hidden rounded-lg border border-ink-12 bg-white">
-        <div className={`flex items-center justify-between px-4 py-3 ${headerBg}`}>
+        <div
+          className={`flex items-center justify-between px-4 py-3 ${headerBg}`}
+        >
           <div className="flex items-center gap-2 text-sm font-semibold text-navy">
             {icon}
             {title}
@@ -1271,12 +1361,16 @@ function AccordionSection({
   if (inPreviewMode) {
     return (
       <div className="overflow-hidden rounded-lg border border-ink-12 bg-white">
-        <div className={`flex items-center justify-between px-4 py-3 ${headerBg}`}>
+        <div
+          className={`flex items-center justify-between px-4 py-3 ${headerBg}`}
+        >
           <div className="min-w-0">
             <div className="flex items-center gap-2 text-sm font-semibold text-navy">
               {icon}
               {title}
-              <span className={`ml-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${countChip}`}>
+              <span
+                className={`ml-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${countChip}`}
+              >
                 {items.length} {items.length === 1 ? "item" : "items"}
               </span>
             </div>
@@ -1333,7 +1427,9 @@ function AccordionSection({
           <div className="flex items-center gap-2 text-sm font-semibold text-navy">
             {icon}
             {title}
-            <span className={`ml-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${countChip}`}>
+            <span
+              className={`ml-1 rounded-full border px-2 py-0.5 text-[10px] font-semibold ${countChip}`}
+            >
               {items.length} {items.length === 1 ? "item" : "items"}
             </span>
           </div>
@@ -1368,7 +1464,9 @@ function ClauseListItem({
   }[tone];
 
   const flagClass = { green: "flag-g", yellow: "flag-y", red: "flag-r" }[tone];
-  const flagLabel = { green: "Standard", yellow: "Watch", red: "Red flag" }[tone];
+  const flagLabel = { green: "Standard", yellow: "Watch", red: "Red flag" }[
+    tone
+  ];
 
   // Consistent circle-family icons across all three severities per UX-audit P2.
   // Was previously mixing CircleCheck / AlertTriangle / OctagonAlert.
@@ -1384,7 +1482,9 @@ function ClauseListItem({
         <div className={`w-1 flex-none ${stripeColor}`} />
         <div className="flex-1 p-3.5">
           <div className="flex items-start justify-between gap-2">
-            <span className="text-sm font-semibold text-navy">{item.title}</span>
+            <span className="text-sm font-semibold text-navy">
+              {item.title}
+            </span>
             <span className={`flag ${flagClass} text-[10px]`}>
               <FlagIcon className="h-3 w-3" />
               {flagLabel}

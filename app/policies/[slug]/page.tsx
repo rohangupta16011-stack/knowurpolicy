@@ -55,6 +55,12 @@ export default function PolicyPage({ params }: { params: { slug: string } }) {
           Short answer
         </p>
         <p className="mt-2">{policy.shortAnswer}</p>
+        <Link
+          href="/analyze"
+          className="btn-primary mt-4 inline-flex text-sm"
+        >
+          Check what your own copy covers, free →
+        </Link>
       </aside>
 
       <H2>Key terms at a glance</H2>

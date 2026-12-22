@@ -54,6 +54,12 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           Short answer
         </p>
         <p className="mt-2">{guide.shortAnswer}</p>
+        <Link
+          href="/analyze"
+          className="btn-primary mt-4 inline-flex text-sm"
+        >
+          See what your own policy says about this, free →
+        </Link>
       </aside>
 
       <H2>What the clause usually looks like</H2>

@@ -3,20 +3,31 @@
 import { useState } from "react";
 import { Loader, ShieldCheck } from "lucide-react";
 import { supabaseBrowser } from "@/lib/supabase";
+import OpenInBrowser, { useInAppBrowser } from "@/components/OpenInBrowser";
 
 export default function SignInPrompt({
   redirectNext = "/analyze",
+  heading = "Sign in to start your free analysis",
+  onBeforeRedirect,
 }: {
   /** Where the OAuth callback should bounce the user after sign-in. */
   redirectNext?: string;
+  heading?: string;
+  /** Runs before leaving for Google, e.g. to keep the picked file. */
+  onBeforeRedirect?: () => Promise<void>;
 }) {
   const [state, setState] = useState<"idle" | "redirecting" | "error">("idle");
   const [error, setError] = useState<string | null>(null);
+  const inApp = useInAppBrowser();
+
+  // Google blocks OAuth inside Instagram/Facebook webviews: hand off instead.
+  if (inApp?.inApp) return <OpenInBrowser os={inApp.os} />;
 
   async function handleSignIn() {
     setError(null);
     setState("redirecting");
     try {
+      await onBeforeRedirect?.();
       const supabase = supabaseBrowser();
       const redirectTo = `${window.location.origin}/auth/callback?next=${encodeURIComponent(redirectNext)}`;
       const { error: authError } = await supabase.auth.signInWithOAuth({
@@ -38,9 +49,7 @@ export default function SignInPrompt({
       <div className="flex items-start gap-2 rounded-md border border-ink-12 bg-cream px-4 py-3 text-sm text-navy-mid">
         <ShieldCheck className="mt-0.5 h-5 w-5 flex-none text-amber" />
         <div>
-          <div className="font-semibold text-navy">
-            Sign in to start your free analysis
-          </div>
+          <div className="font-semibold text-navy">{heading}</div>
           <div className="mt-1 text-xs">
             We use Google sign-in so your free credit, paid analyses, and PDF
             downloads stay attached to your account — no passwords, no extra

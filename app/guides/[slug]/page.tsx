@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ChecklistOffer from "@/components/ChecklistOffer";
 import LegalPageLayout from "@/components/LegalPageLayout";
 import { GUIDES, formatGuideDate, getGuide, type Guide } from "@/lib/guides";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -28,7 +29,11 @@ export function generateMetadata({
       description: guide.description,
       modifiedTime: guide.updated,
     },
-    twitter: { card: "summary_large_image", title: guide.title, description: guide.description },
+    twitter: {
+      card: "summary_large_image",
+      title: guide.title,
+      description: guide.description,
+    },
   };
 }
 
@@ -54,10 +59,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           Short answer
         </p>
         <p className="mt-2">{guide.shortAnswer}</p>
-        <Link
-          href="/analyze"
-          className="btn-primary mt-4 inline-flex text-sm"
-        >
+        <Link href="/analyze" className="btn-primary mt-4 inline-flex text-sm">
           See what your own policy says about this, free →
         </Link>
       </aside>
@@ -67,14 +69,16 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
         {guide.sampleClause}
       </blockquote>
       <p className="text-xs text-navy-mid">
-        Representative wording, paraphrased. Your insurer&apos;s exact text
-        will differ.
+        Representative wording, paraphrased. Your insurer&apos;s exact text will
+        differ.
       </p>
 
       {guide.sections.map((section) => (
         <section key={section.heading} className="space-y-4">
           <H2>{section.heading}</H2>
-          {section.paragraphs?.map((p) => <p key={p}>{p}</p>)}
+          {section.paragraphs?.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
           {section.bullets && (
             <Ul>
               {section.bullets.map((b) => (
@@ -86,6 +90,7 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       ))}
 
       <CheckYourPolicy />
+      <ChecklistOffer />
 
       <H2>Checklist</H2>
       <Ul>
@@ -121,9 +126,9 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
       </Ul>
 
       <p className="text-sm text-navy-mid">
-        This guide explains common policy wording in plain English. It isn&apos;t
-        legal or insurance advice. Always confirm the terms of your own policy
-        with your insurer.
+        This guide explains common policy wording in plain English. It
+        isn&apos;t legal or insurance advice. Always confirm the terms of your
+        own policy with your insurer.
       </p>
 
       {related.length > 0 && (
@@ -155,8 +160,8 @@ function CheckYourPolicy() {
       </p>
       <p className="mt-2 text-sm">
         Upload your policy PDF and KnowUrPolicy pulls out this clause and every
-        other deadline, condition and waiting period, in plain English, in
-        about 30 seconds. Your first analysis is free.
+        other deadline, condition and waiting period, in plain English, in about
+        30 seconds. Your first analysis is free.
       </p>
       <Link href="/analyze" className="btn-primary mt-4">
         Check my policy free
@@ -217,5 +222,7 @@ function H2({ children }: { children: React.ReactNode }) {
 }
 
 function Ul({ children }: { children: React.ReactNode }) {
-  return <ul className="list-disc space-y-2 pl-6 marker:text-amber">{children}</ul>;
+  return (
+    <ul className="list-disc space-y-2 pl-6 marker:text-amber">{children}</ul>
+  );
 }

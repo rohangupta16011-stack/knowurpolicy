@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   return (
     <LegalPageLayout
       title="Privacy Policy"
-      lastUpdated="December 22, 2026"
+      lastUpdated="December 23, 2026"
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Privacy Policy", path: "/privacy" },
@@ -79,6 +79,13 @@ export default function PrivacyPage() {
           analysis. We use it to (a) enforce the one-free-analysis-per-email
           fair-use limit, (b) associate paid credits with your account, and
           (c) attach downloadable PDFs to your purchase record.
+        </li>
+        <li>
+          <strong>Checklist sign-ups</strong> — if you enter your email to get
+          our renewal checklist, we store the email, the date, and which page
+          or ad first brought you to the site. We may email you new clause
+          guides; every email has an unsubscribe option, and you can ask us to
+          delete your email at any time.
         </li>
         <li>
           <strong>Google account profile</strong> (name, email, profile photo)

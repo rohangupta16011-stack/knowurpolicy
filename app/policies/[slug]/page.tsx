@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import ChecklistOffer from "@/components/ChecklistOffer";
 import LegalPageLayout from "@/components/LegalPageLayout";
 import { formatGuideDate } from "@/lib/guides";
 import { POLICIES, getPolicy, type Policy } from "@/lib/policies";
@@ -29,7 +30,11 @@ export function generateMetadata({
       description: policy.description,
       modifiedTime: policy.updated,
     },
-    twitter: { card: "summary_large_image", title: policy.title, description: policy.description },
+    twitter: {
+      card: "summary_large_image",
+      title: policy.title,
+      description: policy.description,
+    },
   };
 }
 
@@ -45,7 +50,10 @@ export default function PolicyPage({ params }: { params: { slug: string } }) {
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Policies", path: "/policies" },
-        { name: `${policy.insurer} ${policy.name}`, path: `/policies/${policy.slug}` },
+        {
+          name: `${policy.insurer} ${policy.name}`,
+          path: `/policies/${policy.slug}`,
+        },
       ]}
     >
       <StructuredData policy={policy} />
@@ -55,26 +63,28 @@ export default function PolicyPage({ params }: { params: { slug: string } }) {
           Short answer
         </p>
         <p className="mt-2">{policy.shortAnswer}</p>
-        <Link
-          href="/analyze"
-          className="btn-primary mt-4 inline-flex text-sm"
-        >
+        <Link href="/analyze" className="btn-primary mt-4 inline-flex text-sm">
           Check what your own copy covers, free →
         </Link>
       </aside>
 
       <H2>Key terms at a glance</H2>
       <p className="text-sm text-navy-mid">
-        From the {policy.insurer} {policy.name} policy wording, UIN {policy.uin}.
-        Clause numbers are in brackets.
+        From the {policy.insurer} {policy.name} policy wording, UIN {policy.uin}
+        . Clause numbers are in brackets.
       </p>
       <dl className="divide-y divide-ink-12 rounded-md border border-ink-12 bg-white">
         {policy.facts.map((f) => (
-          <div key={f.label} className="grid gap-1 px-5 py-3 sm:grid-cols-[12rem_1fr]">
+          <div
+            key={f.label}
+            className="grid gap-1 px-5 py-3 sm:grid-cols-[12rem_1fr]"
+          >
             <dt className="font-semibold">{f.label}</dt>
             <dd>
               {f.value}{" "}
-              <span className="whitespace-nowrap text-xs text-navy-mid">({f.ref})</span>
+              <span className="whitespace-nowrap text-xs text-navy-mid">
+                ({f.ref})
+              </span>
             </dd>
           </div>
         ))}
@@ -88,6 +98,7 @@ export default function PolicyPage({ params }: { params: { slug: string } }) {
       </Ul>
 
       <CheckYourCopy policy={policy} />
+      <ChecklistOffer />
 
       <H2>Frequently asked questions</H2>
       <div className="space-y-5">
@@ -114,8 +125,8 @@ export default function PolicyPage({ params }: { params: { slug: string } }) {
       </Ul>
 
       <p className="text-sm text-navy-mid">
-        KnowUrPolicy is independent and not affiliated with {policy.insurer}. This
-        page summarises the published policy wording in plain English. It
+        KnowUrPolicy is independent and not affiliated with {policy.insurer}.
+        This page summarises the published policy wording in plain English. It
         isn&apos;t legal or insurance advice, and your own policy schedule, plan
         and add-ons decide what applies to you.
       </p>
@@ -214,5 +225,7 @@ function H2({ children }: { children: React.ReactNode }) {
 }
 
 function Ul({ children }: { children: React.ReactNode }) {
-  return <ul className="list-disc space-y-2 pl-6 marker:text-amber">{children}</ul>;
+  return (
+    <ul className="list-disc space-y-2 pl-6 marker:text-amber">{children}</ul>
+  );
 }

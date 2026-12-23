@@ -400,3 +400,9 @@ alter table payments        enable row level security;
 alter table webhook_events  enable row level security;
 alter table waitlist        enable row level security;
 alter table ip_usage_daily  enable row level security;
+
+-- 2026-12-23: first-touch attribution on waitlist rows (checklist sign-ups).
+alter table public.waitlist
+  add column if not exists first_source text,
+  add column if not exists first_campaign text,
+  add column if not exists first_landing text;

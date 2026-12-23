@@ -24,6 +24,7 @@ import LegalDisclaimer from "@/components/LegalDisclaimer";
 import Nav from "@/components/Nav";
 import PaymentButton from "@/components/PaymentButton";
 import QAPanel from "@/components/QAPanel";
+import ChecklistOffer from "@/components/ChecklistOffer";
 import SignInPrompt from "@/components/SignInPrompt";
 import { useInAppBrowser } from "@/components/OpenInBrowser";
 import { stashPendingFile, takePendingFile } from "@/lib/pending-file";
@@ -339,6 +340,9 @@ function AnalyzePageInner() {
           <div className="mt-7">
             <SignInPrompt redirectNext="/analyze" />
           </div>
+          <div className="mt-6">
+            <ChecklistOffer />
+          </div>
         </main>
         <LegalDisclaimer />
       </>
@@ -398,6 +402,12 @@ function AnalyzePageInner() {
             onReset={() => setStage({ kind: "idle" })}
           />
         ) : null}
+
+        {signedOut && (stage.kind === "idle" || stage.kind === "error") && (
+          <div className="mt-8">
+            <ChecklistOffer />
+          </div>
+        )}
 
         {stage.kind === "processing" && (
           <ProcessingView stageIndex={stage.stageIndex} />

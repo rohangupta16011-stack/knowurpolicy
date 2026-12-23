@@ -406,3 +406,9 @@ alter table public.waitlist
   add column if not exists first_source text,
   add column if not exists first_campaign text,
   add column if not exists first_landing text;
+
+-- 2026-12-23: digital products sold on /store (lib/products.ts). They grant no
+-- credit; grant_credit_for_order just marks them disbursed.
+alter table public.payments drop constraint if exists payments_product_check;
+alter table public.payments add constraint payments_product_check
+  check (product in ('analysis','download','qa','kit_claim','kit_compare','kit_renewal','kit_bundle'));

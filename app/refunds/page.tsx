@@ -13,7 +13,7 @@ export default function RefundsPage() {
   return (
     <LegalPageLayout
       title="Refund & Cancellation Policy"
-      lastUpdated="May 24, 2026"
+      lastUpdated="December 23, 2026"
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Refund Policy", path: "/refunds" },
@@ -34,6 +34,7 @@ export default function RefundsPage() {
       <Ul>
         <li>Paid document analyses (after your first free analysis)</li>
         <li>Paid PDF downloads of an analysis</li>
+        <li>Downloadable toolkits from the <a href="/store" className="underline">store</a> (Claim Kit, Comparison Workbook, Renewal Checklist, bundle). If the file fails to download or is unreadable, we refund in full.</li>
         <li>Any future paid product offered on the site</li>
       </Ul>
 

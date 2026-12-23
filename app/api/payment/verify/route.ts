@@ -3,6 +3,8 @@ import { issueDownloadToken } from "@/lib/download-token";
 import { normalizeEmail } from "@/lib/email-normalize";
 import { verifyCheckoutSignature } from "@/lib/razorpay";
 import { isSupabaseConfigured, supabaseAdmin } from "@/lib/supabase-admin";
+import { getProductByKey } from "@/lib/products";
+import { issueProductToken } from "@/lib/product-token";
 
 export const runtime = "nodejs";
 
@@ -23,6 +25,7 @@ export async function POST(req: NextRequest) {
   const paymentId = body?.razorpay_payment_id;
   const signature = body?.razorpay_signature;
   const emailInput = body?.email?.trim() ?? "";
+  const kit = getProductByKey(body?.product ?? "");
   const product: "analysis" | "download" | "qa" =
     body?.product === "download"
       ? "download"
@@ -75,6 +78,19 @@ export async function POST(req: NextRequest) {
     }
   }
 
+  if (kit) {
+    // Digital product: no credit to grant; the RPC only marks the order
+    // disbursed. The buyer gets a 30-day signed download link.
+    if (isSupabaseConfigured()) {
+      await idempotentGrant(orderId, email, `kit_${kit.slug}`);
+    }
+    return NextResponse.json({
+      ok: true,
+      product: `kit_${kit.slug}`,
+      productToken: issueProductToken(kit.slug, emailInput),
+    });
+  }
+
   if (product === "download") {
     // Issue a short-lived signed token bound to this email. The client uses
     // it to authenticate the immediate /api/download/pdf call. No DB row —
@@ -98,7 +114,7 @@ export async function POST(req: NextRequest) {
 async function idempotentGrant(
   orderId: string,
   email: string,
-  product: "analysis" | "download" | "qa",
+  product: string,
 ) {
   try {
     const { data, error } = await supabaseAdmin().rpc("grant_credit_for_order", {

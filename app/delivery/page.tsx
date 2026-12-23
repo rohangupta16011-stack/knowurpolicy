@@ -13,7 +13,7 @@ export default function DeliveryPage() {
   return (
     <LegalPageLayout
       title="Delivery Policy"
-      lastUpdated="May 24, 2026"
+      lastUpdated="December 23, 2026"
       breadcrumb={[
         { name: "Home", path: "/" },
         { name: "Delivery Policy", path: "/delivery" },
@@ -27,7 +27,7 @@ export default function DeliveryPage() {
 
       <H2>1. What we deliver</H2>
       <P>
-        KnowUrPolicy delivers two digital products:
+        KnowUrPolicy delivers these digital products:
       </P>
       <Ul>
         <li>
@@ -38,6 +38,11 @@ export default function DeliveryPage() {
         <li>
           <strong>Downloadable PDF</strong> — the analysis formatted as a PDF
           file that you can save, print, or share.
+        </li>
+        <li>
+          <strong>Toolkits</strong> from the store: PDF guides and templates.
+          The download starts in your browser within seconds of payment, and
+          the download link stays valid for 30 days.
         </li>
       </Ul>
       <P>

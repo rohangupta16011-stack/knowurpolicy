@@ -7,14 +7,16 @@ import {
 import { normalizeEmail } from "@/lib/email-normalize";
 import { getPricingForCountry } from "@/lib/pricing";
 import { isSupabaseConfigured, supabaseAdmin } from "@/lib/supabase-admin";
+import { getProductByKey, type ProductKey } from "@/lib/products";
 
 export const runtime = "nodejs";
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-type Product = "analysis" | "download" | "qa";
+type Product = "analysis" | "download" | "qa" | ProductKey;
 
 function parseProduct(raw: unknown): Product {
+  if (typeof raw === "string" && getProductByKey(raw)) return raw as ProductKey;
   if (raw === "download") return "download";
   if (raw === "qa") return "qa";
   return "analysis";
@@ -44,7 +46,18 @@ export async function POST(req: NextRequest) {
   let amount: number;
   let displayAmount: string;
   let description: string;
-  if (product === "download") {
+  let currency = pricing.currency;
+  let tier = pricing.tier;
+  const kit = getProductByKey(product);
+  if (kit) {
+    // Digital products are priced in INR for every visitor (Razorpay converts
+    // international cards). Tier is recorded as tier2 to satisfy the check.
+    amount = kit.priceInr * 100;
+    displayAmount = `₹${kit.priceInr}`;
+    description = kit.name;
+    currency = "INR";
+    tier = "tier2";
+  } else if (product === "download") {
     amount = Math.round(pricing.downloadPerDoc * 100);
     displayAmount = pricing.downloadPerDocDisplay;
     description = "Download analysis as PDF";
@@ -70,12 +83,12 @@ export async function POST(req: NextRequest) {
   try {
     const order = await razorpayClient().orders.create({
       amount,
-      currency: pricing.currency,
+      currency,
       receipt,
       notes: {
         email,
         product,
-        tier: pricing.tier,
+        tier,
         country: country ?? "unknown",
       },
     });
@@ -92,9 +105,9 @@ export async function POST(req: NextRequest) {
             email,
             razorpay_order_id: order.id,
             amount,
-            currency: pricing.currency,
+            currency,
             status: "created",
-            region_tier: pricing.tier,
+            region_tier: tier,
             product, // critical — webhook/verify keys off this to pick credit type
           });
         if (insertError) {
@@ -103,7 +116,7 @@ export async function POST(req: NextRequest) {
           );
         } else {
           console.log(
-            `[payment/order] inserted payments row for ${order.id} (${product}, ${amount} ${pricing.currency})`,
+            `[payment/order] inserted payments row for ${order.id} (${product}, ${amount} ${currency})`,
           );
         }
       } catch (e) {

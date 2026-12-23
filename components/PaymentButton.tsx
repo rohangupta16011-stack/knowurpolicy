@@ -14,7 +14,7 @@ const RAZORPAY_SCRIPT = "https://checkout.razorpay.com/v1/checkout.js";
 
 type PaymentState = "idle" | "loading" | "success" | "error";
 
-export type Product = "analysis" | "download" | "qa";
+export type Product = "analysis" | "download" | "qa" | `kit_${string}`;
 
 type OrderData = {
   order_id: string;
@@ -30,6 +30,7 @@ export type VerifyResponse = {
   ok: true;
   product: Product;
   downloadToken?: string;
+  productToken?: string;
 };
 
 export default function PaymentButton({
@@ -190,7 +191,9 @@ export default function PaymentButton({
 
   if (state === "success" && !successHidden) {
     const msg =
-      product === "download"
+      product.startsWith("kit_")
+        ? "Payment verified · your download is ready"
+        : product === "download"
         ? "Payment verified · preparing your download…"
         : product === "qa"
           ? "Payment verified · 5 questions added"
@@ -205,7 +208,9 @@ export default function PaymentButton({
 
   const widthClass = fullWidth ? "w-full" : "";
   const defaultLabel =
-    product === "download"
+    product.startsWith("kit_")
+      ? "Buy now"
+      : product === "download"
       ? "Download as PDF"
       : product === "qa"
         ? "Buy 5 questions"

@@ -43,6 +43,7 @@ export default function Nav({ showTryFree = true }: { showTryFree?: boolean }) {
             <Link href="/#features" className="hover:text-navy">How it works</Link>
             <Link href="/#pricing" className="hover:text-navy">Pricing</Link>
             <Link href="/#faq" className="hover:text-navy">FAQ</Link>
+            <Link href="/store" className="hover:text-navy">Toolkits</Link>
           </div>
           <div className="flex items-center gap-2">
             <button

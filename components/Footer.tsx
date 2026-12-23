@@ -14,6 +14,7 @@ export default function Footer() {
         <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
           <Link href="/guides" className="hover:text-navy">Guides</Link>
           <Link href="/policies" className="hover:text-navy">Policies</Link>
+          <Link href="/store" className="hover:text-navy">Toolkits</Link>
           <Link href="/privacy" className="hover:text-navy">Privacy</Link>
           <Link href="/terms" className="hover:text-navy">Terms</Link>
           <Link href="/refunds" className="hover:text-navy">Refunds</Link>

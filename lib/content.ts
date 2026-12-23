@@ -21,7 +21,7 @@ export const FAQS = [
   },
   {
     q: "Do I need an account?",
-    a: "Yes — you sign in with your Google account so your free credit, paid analyses, and any add-ons stay attached to one identity. No password to remember, no separate signup form.",
+    a: "No. Just enter your email: it keeps your free analysis, paid analyses and add-ons together. No password, no signup form.",
   },
   {
     q: "What happens after my free analysis?",

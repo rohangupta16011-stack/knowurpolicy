@@ -25,9 +25,6 @@ import Nav from "@/components/Nav";
 import PaymentButton from "@/components/PaymentButton";
 import QAPanel from "@/components/QAPanel";
 import ChecklistOffer from "@/components/ChecklistOffer";
-import SignInPrompt from "@/components/SignInPrompt";
-import { useInAppBrowser } from "@/components/OpenInBrowser";
-import { stashPendingFile, takePendingFile } from "@/lib/pending-file";
 import { isSupabaseBrowserConfigured, supabaseBrowser } from "@/lib/supabase";
 import type { PricingTier } from "@/lib/pricing";
 import type { AnalysisResult, ClauseItem } from "@/lib/types";
@@ -115,21 +112,6 @@ function AnalyzePageInner() {
   const [auth, setAuth] = useState<AuthState>(
     supabaseConfigured ? { kind: "loading" } : { kind: "skipped" },
   );
-  const inApp = useInAppBrowser();
-
-  // A visitor who picked a PDF before signing in gets it back after the
-  // Google redirect (stashed in IndexedDB by the sign-in prompt).
-  useEffect(() => {
-    if (auth.kind !== "signed_in") return;
-    let cancelled = false;
-    takePendingFile().then((file) => {
-      if (file && !cancelled) pickFile(file);
-    });
-    return () => {
-      cancelled = true;
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [auth.kind]);
 
   // Watch Supabase auth state. When signed in, mirror the Google profile
   // email into the page state so the rest of the flow (analysis, payment,
@@ -309,46 +291,6 @@ function AnalyzePageInner() {
     );
   }
 
-  if (auth.kind === "signed_out" && inApp?.inApp) {
-    return (
-      <>
-        <Nav />
-        <main className="mx-auto max-w-md px-6 pb-32 pt-8">
-          <StepIndicator current={1} />
-          <header className="mt-2">
-            <h1 className="font-display text-3xl font-bold text-navy">
-              Understand what you&apos;re signing
-            </h1>
-            <p className="mt-1.5 text-sm text-navy-mid">
-              Upload any policy, contract, or legal document and get a
-              plain-English breakdown in 30 seconds. Your first analysis is on
-              us.
-            </p>
-          </header>
-          {authError && (
-            <div
-              role="alert"
-              className="mt-5 flex items-start gap-2.5 rounded-md border border-flag-r-text/30 bg-flag-r-bg px-3.5 py-3 text-sm text-flag-r-text"
-            >
-              <TriangleAlert className="mt-0.5 h-4 w-4 flex-none" />
-              <span>
-                Sign-in didn&apos;t go through ({humanizeAuthError(authError)}).
-                Please try again.
-              </span>
-            </div>
-          )}
-          <div className="mt-7">
-            <SignInPrompt redirectNext="/analyze" />
-          </div>
-          <div className="mt-6">
-            <ChecklistOffer />
-          </div>
-        </main>
-        <LegalDisclaimer />
-      </>
-    );
-  }
-
   const signedIn = auth.kind === "signed_in";
   const signedOut = auth.kind === "signed_out";
 
@@ -394,8 +336,7 @@ function AnalyzePageInner() {
             stage={stage}
             email={email}
             emailValid={emailValid}
-            emailLocked={signedIn || signedOut}
-            signedOut={signedOut}
+            emailLocked={signedIn}
             onEmailChange={setEmail}
             onPick={pickFile}
             onAnalyse={analyse}
@@ -403,7 +344,7 @@ function AnalyzePageInner() {
           />
         ) : null}
 
-        {signedOut && (stage.kind === "idle" || stage.kind === "error") && (
+        {!signedIn && (stage.kind === "idle" || stage.kind === "error") && (
           <div className="mt-8">
             <ChecklistOffer />
           </div>
@@ -514,7 +455,6 @@ function UploadView({
   email,
   emailValid,
   emailLocked,
-  signedOut,
   onEmailChange,
   onPick,
   onAnalyse,
@@ -526,9 +466,6 @@ function UploadView({
   /** True when the email is sourced from the auth session (Google profile)
    *  and the user shouldn't be editing it. Hides the email input. */
   emailLocked: boolean;
-  /** Signed-out visitors can pick a file first; the analyse button is
-   *  replaced by Google sign-in, and the file survives the redirect. */
-  signedOut: boolean;
   onEmailChange: (v: string) => void;
   onPick: (f: File | null) => void;
   onAnalyse: () => void;
@@ -681,43 +618,25 @@ function UploadView({
         </div>
       </div>
 
-      {signedOut ? (
-        <div className="mt-6">
-          <SignInPrompt
-            redirectNext="/analyze"
-            heading={
-              selected
-                ? "Sign in with Google to analyse it free"
-                : "Your first analysis is free. Sign in with Google to start"
-            }
-            onBeforeRedirect={async () => {
-              if (selected) await stashPendingFile(selected);
-            }}
-          />
-        </div>
-      ) : (
-        <div className="mt-6 space-y-2">
-          <button
-            type="button"
-            disabled={!canSubmit}
-            onClick={() => onAnalyse()}
-            className="btn-primary w-full text-base"
-          >
-            {!emailValid && !selected
-              ? "Enter email and select a file"
-              : !emailValid
-                ? "Enter your email to continue"
-                : !selected
-                  ? "Select a file to continue"
-                  : "Analyse this document →"}
-          </button>
-          {canSubmit && (
-            <p className="text-center text-xs text-navy-mid">
-              Takes ~30 seconds
-            </p>
-          )}
-        </div>
-      )}
+      <div className="mt-6 space-y-2">
+        <button
+          type="button"
+          disabled={!canSubmit}
+          onClick={() => onAnalyse()}
+          className="btn-primary w-full text-base"
+        >
+          {!emailValid && !selected
+            ? "Enter email and select a file"
+            : !emailValid
+              ? "Enter your email to continue"
+              : !selected
+                ? "Select a file to continue"
+                : "Analyse this document →"}
+        </button>
+        {canSubmit && (
+          <p className="text-center text-xs text-navy-mid">Takes ~30 seconds</p>
+        )}
+      </div>
     </section>
   );
 }

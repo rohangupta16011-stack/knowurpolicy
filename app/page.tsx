@@ -213,7 +213,7 @@ function Hero() {
           </a>
         </div>
         <p className="mt-3 text-xs text-navy-mid">
-          Sign in with Google · no card · 30 seconds
+          Just your email · no card · 30 seconds
         </p>
 
         <ul className="mx-auto mt-10 flex max-w-2xl flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs text-navy-mid">
@@ -456,7 +456,7 @@ function Pricing({ pricing }: { pricing: PricingTier }) {
             <FeatureItem>On-screen preview of every section</FeatureItem>
           </ul>
           <Link href="/analyze" className="btn-secondary mt-6 w-full">
-            Sign in &amp; try free
+            Try free
           </Link>
         </div>
 
